@@ -4,11 +4,13 @@
 
 | Scope | Result | Limits |
 | --- | --- | --- |
-| `node test.cjs` | 98 distinct mock renders across two languages, six kits, eight common screens and one additional story. Twelve interaction flows including skip, failure, retry, inventory, depletion, victory, copy and clipboard fallback. | Executes the scripts declared in index.html against a minimal DOM. No browser layout, native keyboard events or OS clipboard. |
+| `node test.cjs` | 162 distinct mock renders across two languages, ten themes, eight common screens and one additional story. Twenty interaction flows including skip, failure, retry, inventory, depletion, victory, copy and clipboard fallback. | Executes the scripts declared in index.html against a minimal DOM. No browser layout, native keyboard events or OS clipboard. |
 | `node tests/alpha.cjs --strict` | 85 PNGs decoded and compared row by row with their source rectangles. Four JPEG dimensions checked. All 89 hashes match. Zero crops touch an edge at alpha ≥ 18/255. | Lower-alpha pixels can exist. JPEG frames are lossy. Visual continuity still needs review. |
-| `node tools/build.cjs --check` | 14 source images mapped to exact prompts. The no-fetch catalog matches the JSON. | Image generation is stochastic. No exact model or seed was provided. |
+| `node tools/build.cjs --check` | 18 PNG records mapped to exact prompts. The no-fetch catalog matches the JSON. | Image generation is stochastic. No exact model or seed was provided. |
 | Offline resource checks | Local links, referenced images, byte sizes, three 9-slice centers and source hashes verified. Lowest of seven sampled foreground/background token pairs was 8.50:1. | External Markdown links are parsed as URLs, with no availability guarantee. These samples exclude imagery, blending and browser styles. |
 | `./tests/type.ps1` in PowerShell on Windows | 84 Leelawadee UI measurements. Seven fixtures × two weights × two sizes × three widths. Eight wrapped. Maximum ink height was 1.289 em. | Headless WPF measurements at 16 and 32 device-independent pixels. Text areas 294, 650, 550 approximate the fixture at 360, 768 and 1280 px. No browser pixel comparison or player study. |
+
+The three TTFs pass 182 code point checks each and the Lab Score derivative passes 200 numeral-pair checks in Windows WPF. Reproduce with `node tests/fonts.cjs` and `./tests/score.ps1`. The SVG release contains 10,368 different outlines and placements after excluding color and labels. Check the downloaded archive with `python tests/badges.py ../game-badges.zip`.
 
 The supplied starter snapshot reported browser spot checks on its earlier Cozy menu, Dark inventory and Pastel victory. The new interface has **no native browser or device screenshot sign-off**. No Studio or Player testing has been performed.
 
@@ -18,7 +20,7 @@ The starter crops had 12 perimeter contacts above the alpha threshold. Five had 
 
 ## Visual checks still needed
 
-On a separate QA setup with Playwright for Python and Chromium already available, the optional command `python tests/screens.py ../lab-captures` opens an isolated headless browser, writes outside the repository and runs 72 width probes. It has not been run for this revision. The gallery and fast Node suite require neither package.
+On a separate QA setup with Playwright for Python and Chromium already available, the optional command `python tests/screens.py ../lab-captures` opens an isolated headless browser, writes outside the repository and runs 120 width probes. It has not been run for this revision. The gallery and fast Node suite require neither package.
 
 1. Open `index.html` at 360, 768 and 1280 CSS px. Review both languages and normal / Aa × 2. Repeat with actual browser zoom at 200%. Verify no page overflow and no clipped Thai marks.
 2. Capture the storybook menu, inventory, disabled controls, focus, failed load, retry, HUD, quest and both outcomes. Save only the gallery viewport. Inspect corners on pale and dark backgrounds. Cross-check labels at 1× and 2× density.

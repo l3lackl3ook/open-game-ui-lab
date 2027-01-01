@@ -1,0 +1,254 @@
+[
+  {
+    "path": "vectors/navigation/home.svg",
+    "category": "navigation",
+    "name": "Home",
+    "th": "หน้าหลัก",
+    "sha256": "05ca0fbc03e1d1ef051c041f8b12dc3acd4be0d1ac2dd3a7168f9222499bf010"
+  },
+  {
+    "path": "vectors/navigation/back.svg",
+    "category": "navigation",
+    "name": "Go back",
+    "th": "ย้อนกลับ",
+    "sha256": "338891292d7f1554f927440e8b27090d3b98442a7a715200c435d33056da078a"
+  },
+  {
+    "path": "vectors/navigation/exit.svg",
+    "category": "navigation",
+    "name": "Leave game",
+    "th": "ออกจากเกม",
+    "sha256": "c60cd123d6f0e265c514f6e09ab68b273eb4b17083146414f9e53c1f6c284a58"
+  },
+  {
+    "path": "vectors/navigation/compass.svg",
+    "category": "navigation",
+    "name": "Compass",
+    "th": "เข็มทิศ",
+    "sha256": "58bcbb106846f5e5964a7eda6ff3dfb75030e9d31b0cf670f7536a2422392db2"
+  },
+  {
+    "path": "vectors/navigation/journal.svg",
+    "category": "navigation",
+    "name": "Quest journal",
+    "th": "บันทึกภารกิจ",
+    "sha256": "5caa2355b46fc5415d47029b4894d9b43933c4b9aa3c1fd672687609e08390e4"
+  },
+  {
+    "path": "vectors/navigation/settings.svg",
+    "category": "navigation",
+    "name": "Settings",
+    "th": "ตั้งค่า",
+    "sha256": "2fbfe1d270bb964b5a264a6e79fcdc49509738ae648a26dc959a0f584be628ef"
+  },
+  {
+    "path": "vectors/status/health.svg",
+    "category": "status",
+    "name": "Health",
+    "th": "พลังชีวิต",
+    "sha256": "87beea95dee204be7478aba42153cc62231409efa53b9d5941a5805b4e96f555"
+  },
+  {
+    "path": "vectors/status/energy.svg",
+    "category": "status",
+    "name": "Energy",
+    "th": "พลังงาน",
+    "sha256": "7dca532912dc0011f1bd36928c1aa672d0d5111f43f456987ada28725922e909"
+  },
+  {
+    "path": "vectors/status/mana.svg",
+    "category": "status",
+    "name": "Mana",
+    "th": "พลังเวท",
+    "sha256": "69b1dd3ae578e0f8f3c37b8f1c4a8a4601e435b45cfa3e746f691d8fef6652c5"
+  },
+  {
+    "path": "vectors/status/guard.svg",
+    "category": "status",
+    "name": "Armor",
+    "th": "เกราะป้องกัน",
+    "sha256": "691d0d35f6e018571f04470caaf526ec40ed2879e8ab259089bfb1c5d9aa6282"
+  },
+  {
+    "path": "vectors/status/timer.svg",
+    "category": "status",
+    "name": "Time left",
+    "th": "เวลาที่เหลือ",
+    "sha256": "a8dcfa0d9093acbdebb064df50ef179edb55266ecbc7a1496b1aec1dc28b5f10"
+  },
+  {
+    "path": "vectors/status/rank.svg",
+    "category": "status",
+    "name": "Rank",
+    "th": "อันดับ",
+    "sha256": "1429a23843e32b8f2ef0255cf90d24a54283596640dc9e60f1a5f3934b3fa001"
+  },
+  {
+    "path": "vectors/inventory/pack.svg",
+    "category": "inventory",
+    "name": "Backpack",
+    "th": "กระเป๋าเป้",
+    "sha256": "dfbb1fc25b464338c4a34467cdc7501e74a8b15fd7d0c00c02c9cca7c85c7706"
+  },
+  {
+    "path": "vectors/inventory/potion.svg",
+    "category": "inventory",
+    "name": "Potion",
+    "th": "ขวดยา",
+    "sha256": "26247c9464cd8f7a64ad3a583e42ee240d6be40851578a5213b92675433bc932"
+  },
+  {
+    "path": "vectors/inventory/key.svg",
+    "category": "inventory",
+    "name": "Key",
+    "th": "กุญแจ",
+    "sha256": "11c43848077c06018f815152f619132c4e9e5ec58cb7c670a28aa25168890e3d"
+  },
+  {
+    "path": "vectors/inventory/chest.svg",
+    "category": "inventory",
+    "name": "Treasure chest",
+    "th": "หีบสมบัติ",
+    "sha256": "944417b40e8e4c42fe0f7953b6fa14f646e2fb1b44867133836de06a4c79b293"
+  },
+  {
+    "path": "vectors/inventory/gem.svg",
+    "category": "inventory",
+    "name": "Gem",
+    "th": "อัญมณี",
+    "sha256": "1fce12540f94b3ba0aa04656ecffe61b77d4f91d78f90b3cab395c10b864be68"
+  },
+  {
+    "path": "vectors/inventory/coin.svg",
+    "category": "inventory",
+    "name": "Coin",
+    "th": "เหรียญ",
+    "sha256": "e802894abfd9833aaa6e945ef412351a7c85319e4482605ff07069ff867e6119"
+  },
+  {
+    "path": "vectors/combat/sword.svg",
+    "category": "combat",
+    "name": "Sword",
+    "th": "ดาบ",
+    "sha256": "4e426f461948cf1b3c2e006bc66a2088b74cef1955dfe5bbdd4a9e427d48863b"
+  },
+  {
+    "path": "vectors/combat/bow.svg",
+    "category": "combat",
+    "name": "Bow and arrow",
+    "th": "ธนูและลูกศร",
+    "sha256": "6d1ebbfb7f1b20223827431be9598d7cda0a62039ddc5a66ddf4fb33028b88bf"
+  },
+  {
+    "path": "vectors/combat/axe.svg",
+    "category": "combat",
+    "name": "Battle axe",
+    "th": "ขวานศึก",
+    "sha256": "d3ed84874ea979a7560bef54b80fe7137cba234e312d4059f9d89380e3a6e0cd"
+  },
+  {
+    "path": "vectors/combat/flame.svg",
+    "category": "combat",
+    "name": "Fire attack",
+    "th": "โจมตีด้วยไฟ",
+    "sha256": "85b9c98aec09643235b1fe8565de893285c19354b43828a8e6b849698e260951"
+  },
+  {
+    "path": "vectors/combat/aim.svg",
+    "category": "combat",
+    "name": "Aim",
+    "th": "เล็งเป้า",
+    "sha256": "0cde3dde71f3a09712f7f6a9fc0b8d1d5479805f5a660c22bd726ed834caac61"
+  },
+  {
+    "path": "vectors/combat/wand.svg",
+    "category": "combat",
+    "name": "Magic wand",
+    "th": "คทาเวท",
+    "sha256": "535fc91010a12861193ec03a09b5813bc891a49a00643fbf8f2737bb20a72ef6"
+  },
+  {
+    "path": "vectors/world/flag.svg",
+    "category": "world",
+    "name": "Checkpoint",
+    "th": "จุดตรวจ",
+    "sha256": "a4f6b4380545a79ccb5ed8495f5fa54cf2e949a2c324eabb2a198b0eaf00c022"
+  },
+  {
+    "path": "vectors/world/map.svg",
+    "category": "world",
+    "name": "Map",
+    "th": "แผนที่",
+    "sha256": "3767a43c1f8dfa62b39186aa5736e706e9bdd2c8a060c66eaf87ae3a15e7cbd4"
+  },
+  {
+    "path": "vectors/world/camp.svg",
+    "category": "world",
+    "name": "Campsite",
+    "th": "จุดตั้งแคมป์",
+    "sha256": "04b0f86c2153f957db664f190d2cfe76c0066d6c4a6861b2231c5538338fda5a"
+  },
+  {
+    "path": "vectors/world/peaks.svg",
+    "category": "world",
+    "name": "Mountains",
+    "th": "ภูเขา",
+    "sha256": "6e4b3344186af0d059725bfbd4a0d8835341b66278f3892eb49a6c2629e21d89"
+  },
+  {
+    "path": "vectors/world/night.svg",
+    "category": "world",
+    "name": "Night",
+    "th": "กลางคืน",
+    "sha256": "09d8a4e2c31bc33ba3c1a91bc0c1ef5825f0cfe3eca5b806b6d1446021255379"
+  },
+  {
+    "path": "vectors/world/portal.svg",
+    "category": "world",
+    "name": "Portal",
+    "th": "ประตูมิติ",
+    "sha256": "f65be20c17b3e4c98465a8767b46f240359c1e1a63af19b8c32281c1c8a2eec1"
+  },
+  {
+    "path": "vectors/controls/play.svg",
+    "category": "controls",
+    "name": "Play",
+    "th": "เล่น",
+    "sha256": "c82b925ea828357e3672305fc5f51619608cca696d631b0958011e8b4129a18b"
+  },
+  {
+    "path": "vectors/controls/pause.svg",
+    "category": "controls",
+    "name": "Pause",
+    "th": "หยุดชั่วคราว",
+    "sha256": "8e8f627576877a3b1f7657ae7aac34108282d086cf533166e30acdcf2f6386d4"
+  },
+  {
+    "path": "vectors/controls/retry.svg",
+    "category": "controls",
+    "name": "Retry",
+    "th": "ลองใหม่",
+    "sha256": "a622a3cd3b9790481d27dc3a83a85b5c0256c383568ddcad0562fde152e7a992"
+  },
+  {
+    "path": "vectors/controls/sound.svg",
+    "category": "controls",
+    "name": "Sound on",
+    "th": "เปิดเสียง",
+    "sha256": "1e86a48fb76e3132c7fd6fd45cf9ac679a295a64faa2a78ead2099d4768d2ca2"
+  },
+  {
+    "path": "vectors/controls/mute.svg",
+    "category": "controls",
+    "name": "Mute",
+    "th": "ปิดเสียง",
+    "sha256": "af3e771d1f18745ac205d96e527fb7d03cb3a2f5639ab7cc97cbb1acc3009447"
+  },
+  {
+    "path": "vectors/controls/gamepad.svg",
+    "category": "controls",
+    "name": "Controller",
+    "th": "จอยเกม",
+    "sha256": "c22a013cf64580b9652c4adb5fe273cba0289570e5054bb753b836ca57278b28"
+  }
+]

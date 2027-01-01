@@ -1,6 +1,6 @@
 # Provenance and reuse · ที่มาและการนำไปใช้
 
-All 14 image sources were produced with hosted ImageGen on 2027-01-01. No external reference images were supplied. The service reported neither an exact model identifier nor a reusable seed. The [machine-readable source ledger](../cookbook.json) gives each original's exact submitted prompt, tool, pixel dimensions, measured aspect ratio, transparency, byte size, limitation, SHA-256 and derived paths. The named fictional games are examples.
+Hosted ImageGen produced 14 initial plates, a four-scene expansion sheet and two promotional posters on 2027-01-01. Only the posters use references, all taken from this project. The service reported neither an exact model identifier nor a reusable seed. The [machine-readable source ledger](../cookbook.json) gives each original's exact submitted prompt, tool, pixel dimensions, measured aspect ratio, transparency, byte size, limitation, SHA-256 and derived paths. The named fictional games are examples.
 
 | Files | Origin or transformation | Grant |
 | --- | --- | --- |
@@ -8,9 +8,13 @@ All 14 image sources were produced with hosted ImageGen on 2027-01-01. No extern
 | Three UI sheets and the storyboard PNG | [ChatGPT ImageGen prompts](../art/provenance.json) | Art |
 | Dark fantasy, pastel arcade and minimal competitive UI sheets | [ChatGPT ImageGen prompts](../art/provenance-more.json) | Art |
 | Three additional scene PNGs and wide-buttons.png | [Codex ImageGen prompts](../art/extended-prompts.json) | Art |
+| Rally, farm, frost and port backgrounds | Four lossless 768 × 512 quadrants of the [expansion sheet](../art/scene-pack.json) with its SHA-256 and crop bounds. Shared controls come from Minimal, Cozy, Sci-fi and Gothic respectively. | Art |
+| Two promotional posters | [Exact prompts and references](../showcase/briefs.json). Reinterpretations of the scenes. | Art |
+| SVG symbols and badge exports | Original line geometry in [six categories](../VECTORS.md), composed with the badge renderer | Art |
+| Three TTFs, matching licenses and Lab Score generator | [Pinned sources and modifications](../fonts/provenance.json) | SIL OFL 1.1 |
 | Every PNG under sprites/ | Lossless rectangular RGBA extraction from the named sheet. See the [per-file crop ledger](../sprites-manifest.json). | Art |
 | Every JPG under sprites/ | Four supplied storyboard frame crops with lossy encoding. Original JPEG encoder settings unavailable. | Art |
-| index.html, app.js, style.css, all scripts under tools/ and tests/, test.cjs | Project-specific UI and checks | MIT |
+| index.html, app.js, badges.js, library.js, style.css, fonts/fonts.css, all scripts under tools/ and tests/, test.cjs | Project-specific UI and checks | MIT |
 | All Markdown and JSON, including art/ prompt records | Project writing and data. External links retain their own terms. | MIT |
 | catalog.js and cookbook.json | Generated locally from the project records by [the builder](../tools/build.cjs) | MIT |
 | LICENSE | Standard MIT text with project notice | [MIT](../LICENSE) |

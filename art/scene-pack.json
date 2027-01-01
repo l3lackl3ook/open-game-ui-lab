@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "tool": "Codex ImageGen",
+  "model": null,
+  "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+  "references": [],
+  "sheet": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+  },
+  "crops": {
+    "rally-background.png": [
+      0,
+      0,
+      768,
+      512
+    ],
+    "farm-background.png": [
+      768,
+      0,
+      1536,
+      512
+    ],
+    "frost-background.png": [
+      0,
+      512,
+      768,
+      1024
+    ],
+    "port-background.png": [
+      768,
+      512,
+      1536,
+      1024
+    ]
+  }
+}

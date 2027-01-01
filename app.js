@@ -7,10 +7,15 @@ const themes = {
   pixel: ['Moss Garden','สวนมอส','Pixel RPG','พิกเซล RPG','inventory','Find a seedling for the forest nursery.','หาต้นกล้าให้เรือนเพาะชำในป่า','acorn mushroom potion sprout key crystal'],
   dark: ['Night Gate','ประตูรัตติกาล','Gothic','กอทิก','quest','Open the spellbook and awaken the moth.','เปิดตำราเวทเพื่อปลุกผีเสื้อกลางคืน','Relic Seal Rune Key Map Candle'],
   pastel: ['Candy Cloud','เมฆลูกกวาด','Arcade','อาร์เคด','win','Collect three stars above the clouds.','เก็บดาวสามดวงเหนือก้อนเมฆ','Star Gem Gift Coin Heart Ticket'],
-  minimal: ['Sprint Lab','เส้นทางปริศนา','Puzzle','ปริศนา','loading','Connect a path through the sliding tiles.','ต่อเส้นทางบนกระเบื้องเลื่อนให้ครบ','Pass Badge Timer Boost Map Medal']
+  minimal: ['Sprint Lab','เส้นทางปริศนา','Puzzle','ปริศนา','loading','Connect a path through the sliding tiles.','ต่อเส้นทางบนกระเบื้องเลื่อนให้ครบ','Pass Badge Timer Boost Map Medal'],
+  rally: ['Copper Ridge','โค้งตะวันลับ','Racing','แข่งรถ','hud','Cross the summit before sunset.','ขับข้ามยอดเขาก่อนอาทิตย์ตก','Tire Fuel Map Clock Turbo Brake'],
+  farm: ['Pumpkin Yard','ไร่ฟักทอง','Farming','ทำฟาร์ม','home','Bring the hens home before sunset.','พาแม่ไก่กลับเล้าก่อนค่ำ','Corn Eggs Water Seed Hoe Apple'],
+  frost: ['Aurora Camp','ค่ายแสงเหนือ','Survival','เอาตัวรอด','quest','Keep the fire burning through the night.','รักษากองไฟให้ติดตลอดคืน','Flint Rope Lantern Fuel Axe Boots'],
+  port: ['Sunlit Harbor','นครริมทะเล','Strategy','วางแผน','inventory','Supply the port before the fleet sails.','ส่งเสบียงให้ทันก่อนกองเรือออก','Gold Wheat Wood Sail Stone Clay']
 };
 const itemsTH = 'บ้าน หนังสือ ดาว จดหมาย โคมไฟ หัวใจ วิทยุ นำทาง สัญญาณ ออกซิเจน ประแจ กระเป๋า ลูกโอ๊ก เห็ด ยา ต้นกล้า กุญแจ ผลึก วัตถุโบราณ ตรา อักขระ กุญแจ แผนที่ เทียน ดาว อัญมณี ของขวัญ เหรียญ หัวใจ ตั๋ว บัตร ตรารับรอง นาฬิกา เร่งเวลา แผนที่ เหรียญรางวัล'.split(' ');
 const ids = Object.keys(themes);
+itemsTH.push(...'ยาง น้ำมัน แผนที่ เวลา เทอร์โบ เบรก ข้าวโพด ไข่ น้ำ เมล็ด จอบ แอปเปิล หินไฟ เชือก ตะเกียง เชื้อเพลิง ขวาน รองเท้า ทอง ข้าว ไม้ ใบเรือ หิน ดิน'.split(' '));
 const pages = {
   home:['เมนู','Menu'], loading:['โหลด','Loading'], hud:['สถานะ','HUD'],
   inventory:['คลังของ','Inventory'], quest:['ภารกิจ','Quest'], win:['ชนะ','Win'],
@@ -29,8 +34,9 @@ const tr=pair=>L(...pair);
 const current=()=>themes[theme];
 const sources=()=>catalog.sources.filter(s=>s.themes.includes(theme));
 const sceneFor=id=>catalog.sources.find(s=>s.kind==='scene'&&s.themes.includes(id));
-const byTheme=()=>catalog.sprites.filter(s=>s.theme===theme);
-const sprite=name=>'sprites/'+theme+'-'+name+'.png';
+const kitId=()=>catalog.reuse[theme]||theme;
+const byTheme=()=>catalog.sprites.filter(s=>s.theme===kitId() && (theme===kitId()||!s.path.endsWith('.jpg')));
+const sprite=name=>'sprites/'+kitId()+'-'+name+'.png';
 const format=id=>sceneFor(id).width>sceneFor(id).height?'desktop':'mobile';
 const button=(action,text,alt=false,disabled=false)=>
   '<button class="art-btn'+(alt?' alt':'')+'" data-action="'+action+'"'+(disabled?' disabled':'')+'><span>'+text+'</span></button>';
@@ -180,7 +186,7 @@ function paint(){
     style.setProperty('--'+state,'url("'+sprite(state)+'")');
   }
   style.setProperty('--large',byTheme().some(i=>i.name==='wide')?'url("'+sprite('wide')+'")':'var(--primary)');
-  $('counter').textContent='0'+(ids.indexOf(theme)+1)+' / 06';
+  $('counter').textContent=String(ids.indexOf(theme)+1).padStart(2,'0')+' / '+ids.length;
   $('title').textContent=L(current()[1],current()[0]);
   $('category').textContent=L(current()[3],current()[2])+' · '+(format(theme)==='mobile'?L('มือถือ','Mobile'):L('เดสก์ท็อป','Desktop'));
   $('lead').textContent=L(current()[6],current()[5]);
@@ -205,6 +211,7 @@ function filter(){
 }
 function language(){
   document.documentElement.lang=lang;
+  if(typeof refreshLibrary==='function')refreshLibrary();
   document.title='Open Game UI Lab · '+L('ตัวอย่างหน้าจอเกมและชุดภาพ','Game screens and assets');
   $('lang').textContent=L('English','ไทย');$('lang').lang=L('en','th');
   document.querySelectorAll('[data-en]').forEach(el=>{

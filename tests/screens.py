@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 SIZES = (360, 768, 1280)
-THEMES = ("cozy", "scifi", "pixel", "dark", "pastel", "minimal")
+THEMES = ("cozy", "scifi", "pixel", "dark", "pastel", "minimal", "rally", "farm", "frost", "port")
 
 
 def run(folder):
@@ -46,7 +46,7 @@ def run(folder):
         browser.close()
     if errors:
         raise AssertionError(errors)
-    print("PASS 72 layout probes. Review the captures for clipping, marks and focus.")
+    print("PASS 120 layout probes. Review the captures for clipping, marks and focus.")
 
 
 if __name__ == "__main__":

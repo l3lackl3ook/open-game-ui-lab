@@ -1,0 +1,22 @@
+/* Serve these files alongside each font family's OFL.txt. */
+@font-face {
+  font-family: "Lab Score";
+  src: url("labscore/LabScore-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("chakrapetch/ChakraPetch-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mali";
+  src: url("mali/Mali-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

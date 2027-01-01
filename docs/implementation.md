@@ -1,6 +1,6 @@
 # Live type and scalable controls · ข้อความจริงและกรอบยืด
 
-A lettering illustration has one fixed raster appearance. It cannot supply glyphs, shaping tables or an installable font. This lab ships no font files. The label, selection, focus and game state are native HTML. The images are replaceable decoration.
+A lettering illustration has one fixed raster appearance. It cannot supply glyphs, shaping tables or an installable font. Installable [OFL fonts](../fonts/README.md) are separate downloads. The label, selection, focus and game state are native HTML. The images are replaceable decoration.
 
 ## Typography and contrast
 
@@ -15,7 +15,7 @@ Test **พื้นที่**, **กู้คืน**, **จุดพักอ�
 
 ทดสอบที่ความกว้าง 360, 768 และ 1280 พิกเซล เปิด Aa × 2 และลองซูมเบราว์เซอร์แยกกัน ปุ่มต้องสูงขึ้นได้โดยไม่ตัดสระหรือซ่อนข้อความ ดูว่าเมื่อกด Tab ยังเห็นขอบโฟกัสและสถานะที่เลือกอยู่เสมอ
 
-The gallery uses local Leelawadee UI, Noto Sans Thai, then system fallback. For the web or an engine that supports font files, check [Anuphan and its OFL](https://github.com/google/fonts/tree/main/ofl/anuphan), [Noto Sans Thai](https://github.com/google/fonts/tree/main/ofl/notosansthai) and the [Latin font sources](../RESEARCH.md). Preserve upstream notices when distributing font software. Check the actual release for reserved names and supported scripts.
+Body text uses Leelawadee UI, Noto Sans Thai, then system fallback. Titles and scores use local Mali, Chakra Petch and Lab Score. For the web or an engine that supports font files, check [Anuphan and its OFL](https://github.com/google/fonts/tree/main/ofl/anuphan), [Noto Sans Thai](https://github.com/google/fonts/tree/main/ofl/notosansthai) and the [Latin font sources](../RESEARCH.md). Preserve upstream notices when distributing font software. Check the actual release for reserved names and supported scripts.
 
 Keep ordinary text above 4.5:1 and large text above 3:1. Use explicit selection marks as well as color, a visible high-contrast focus indicator, and 44 CSS px minimum action height in the lab. Design tokens are in [tokens.json](tokens.json). Its palettes are design choices. The first three colors represent base, accent and light text. Check contrast against the actual surface, including hover. The palette alone cannot certify the full screen.
 

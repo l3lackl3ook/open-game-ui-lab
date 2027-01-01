@@ -1,6 +1,6 @@
 # Prompt cookbook · สั่งภาพให้ต่อเป็น UI ได้
 
-Start with [the live lab](../index.html). Pick a theme, choose a source, then expand the prompt. The copy button uses the original submitted text. If clipboard permission is blocked, the text is selected for manual copy. See [all 14 recipes](../cookbook.json) for dimensions, constraints, file hashes, and limitations. The JSON's suggested checks and negatives are guidance for future iterations. They were not separately sent to the image model.
+Start with [the live lab](../index.html). Pick a theme, choose a source, then expand the prompt. The copy button uses the original submitted text. If clipboard permission is blocked, the text is selected for manual copy. See [all 18 source records](../cookbook.json) for dimensions, constraints, file hashes, and limitations. The JSON's suggested checks and negatives are guidance for future iterations. They were not separately sent to the image model.
 
 ## From brief to working menu · ตัวอย่างเรือส่งโคม
 
@@ -53,4 +53,4 @@ Translate this proposed brief into one plain-language instruction. A generator m
 
 > Read cookbook.json, sprites-manifest.json and docs/tokens.json locally. Pick a reviewed file by purpose, confirm its hash and license, then implement live Thai and English labels on an opaque surface. Use native buttons with visible focus. Preserve the subject when the text wraps. Show a loading, error and retry path. Return the exact relative paths and credit line. If art is missing, use plain styled controls. Do not call a generation API, send files anywhere or import fonts automatically.
 
-For an optional reference pass, only use images you own and can submit. Record creator permission, intended use and which composition detail to keep. Do not transfer a private reference into a public manifest. This set used no reference uploads. For a repeatable build, pin the reviewed Git revision, verify hashes and reuse the files. A model ID and seed were not reported by these hosted runs.
+For an optional reference pass, only use images you own and can submit. Record creator permission, intended use and which composition detail to keep. Do not transfer a private reference into a public manifest. The scene and component generations used no reference uploads. The two promotional posters used only project assets. For a repeatable build, pin the reviewed Git revision, verify hashes and reuse the files. A model ID and seed were not reported by these hosted runs.

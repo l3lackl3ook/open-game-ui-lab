@@ -1,0 +1,37 @@
+{
+  "tool": "Codex ImageGen",
+  "date": "2027-01-01",
+  "model": null,
+  "seed": null,
+  "license": "CC-BY-4.0",
+  "posters": [
+    {
+      "file": "six-designs.png",
+      "references": [
+        "art/cozy-background.png",
+        "art/scifi-background.png",
+        "art/pixel-background.png",
+        "art/dark-background.png",
+        "art/pastel-background.png"
+      ],
+      "prompt": "Create a single horizontal editorial poster, about 3:2 aspect, for a free game design project. Use ALL FIVE supplied original artwork references faithfully and add one minimal puzzle image described here. Six sharp full-color poster tiles, three columns by two rows, compact black gutters, on an elegant ink black background. Reserve a black masthead across top, one fifth of cover height, for a bold clean single-line ivory modern condensed grotesk title reading exactly \"OPEN GAME UI LAB\" with one orange plus sign on its left and no other writing. No subtitles. Visually striking high-end game art direction magazine. Top left shows the indigo courier cat in its Thai lantern boat. Top center the orbital rescue tug above gold planet, top right the pixel inventory frog cabinet. Bottom left the gothic red moth book, bottom center the happy squirrel with trophy, bottom right a single small chartreuse ball following a continuous lime green path recessed in an elegant ivory ceramic sliding maze, four by four rounded square tiles with two navy blockers on midnight blue surface, isometric view product photograph. Use close crops focused on each hero object, no mixing between tiles. Keep all six images and all margins fully visible, flat view, no device or mockup. Do not add any new characters or marks.",
+      "limitation": "Promotional reinterpretation. The puzzle is described in text, and the other five subjects use project art as reference. This is not a screenshot.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2610490,
+      "sha256": "dd6a4b70d21cccb5d270483ddcf27b3c76a1ffdafee4c3f4ef6d6431f15ab00f"
+    },
+    {
+      "file": "free-assets.png",
+      "references": [
+        "showcase/six-designs.png"
+      ],
+      "prompt": "Turn this original game's design library poster into a clean 5:4 near-square landscape itch.io game asset cover. A strong black editorial design. Large bold ivory masthead \"OPEN GAME UI LAB\" in one line, with an orange plus sign. Exactly six clean bright panels in three columns and two rows below the headline. Keep the indigo Thai boat cat, rescue ring, pixel frog inventory, moth book, flying squirrel with trophy, and ceramic lime puzzle in exactly the same order. Focus on clear and vibrant subject closeups. Keep a modest safe black margin around every edge. Add an orange stripe footer reading only \"FREE GAME ASSETS\" in bold black upper case type perfectly spelled, centered with generous margins. No other lettering, marks, or numbers. Full bleed original cover design, no external references.",
+      "limitation": "Promotional cover. Lettering is raster artwork.",
+      "width": 1402,
+      "height": 1122,
+      "bytes": 2343674,
+      "sha256": "0baeaeb532b1bf583fc3319a12e215554cd6420a445d176ee5c097fb59a91856"
+    }
+  ]
+}

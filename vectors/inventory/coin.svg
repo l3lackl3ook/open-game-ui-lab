@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="ogl-inventory-coin">
+  <title id="ogl-inventory-coin">Coin</title>
+  <path d="M12 6.5 16 12 12 17.5 8 12Z"/>
+  <circle cx="12" cy="12" r="9"/>
+</svg>

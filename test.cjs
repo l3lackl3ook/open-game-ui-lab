@@ -33,7 +33,8 @@ const context=vm.createContext({document,navigator:{clipboard:{writeText:t=>{cop
   setInterval(fn){job=fn;return 1},clearInterval(){job=null}});
 const js=code=>vm.runInContext(code,context);
 const scripts=[...html.matchAll(/<script defer src="([^"]+)"/g)].map(m=>m[1]);
-assert.deepEqual(scripts,['catalog.js','app.js']);
+assert.deepEqual(scripts,['catalog.js','badges.js','library.js','app.js']);
+['font-0','font-1','font-2'].forEach(id=>elements.set(id,element(id)));
 scripts.forEach(f=>js(read(f)));
 assert.match(get('scene').innerHTML,/เริ่มเกม/);
 function fire(id,property,value){
@@ -48,12 +49,14 @@ const theme=id=>fire('themes','theme-id',id);
 const at=p=>assert.equal(js('page'),p);
 function refs(s){
   for(const [,file] of s.matchAll(/(?:href|src)="([^"]+)"/g)){
-    if(file.startsWith('#'))get(file.slice(1));else local(file);
+    if(file.startsWith('#'))get(file.slice(1));
+    else if(file.startsWith('https://'))new URL(file);
+    else local(file);
   }
   for(const image of s.matchAll(/<img\b[^>]*>/g))assert.match(image[0],/\balt="/);
 }
 refs(html);
-assert.ok(!/<(?:link|script|img)\b[^>]*https?:/.test(html));
+assert.ok(!/<(?:link(?! rel="canonical")|script|img)\b[^>]*https?:/.test(html));
 const seen=new Set();
 for(const locale of ['th','en']){
   if(document.documentElement.lang!==locale)get('lang').onclick();
@@ -103,14 +106,25 @@ for(const locale of ['th','en']){
     at('loading');click('simulate');page('home');assert.equal(job,null);
   }
 }
-assert.equal(seen.size,14);
+assert.equal(seen.size,18);
 select('platform','mobile');assert.equal(js('matches().join()'),'pixel,pastel');
 page('cutscene');assert.notEqual(js('page'),'cutscene');assert.equal(get('platform').value,'mobile');
 select('genre','dark');assert.equal(get('empty').hidden,false);assert.equal(get('result').hidden,true);
-get('reset').onclick();assert.equal(js('matches().length'),6);
+get('reset').onclick();assert.equal(js('matches().length'),10);
 get('scale').onclick();assert.equal(document.body.classList.big,true);
 get('scale').onclick();assert.equal(document.body.classList.big,false);
 get('lang').onclick();assert.equal(document.documentElement.lang,'th');
+refs(get('font-grid').innerHTML);
+for(const category of js('new Set(catalog.icons.map(i=>i.category))')){
+  select('category-filter',category);refs(get('icon-list').innerHTML);
+  assert.equal(get('icon-list').innerHTML.split('<img ').length,7);
+}
+select('category-filter','all');
+select('symbol','35');select('frame','11');select('ornament','3');select('rank','6');
+assert.match(get('one-badge').download,/gamepad-f12-m4-r6.svg/);
+assert.equal(decodeURIComponent(get('one-badge').href.split(',')[1]),get('crest').innerHTML);
+get('try-text').value='<img>พื้นที่ ๐๘';get('try-text').oninput();
+assert.equal(get('font-0').textContent,'<img>พื้นที่ ๐๘');
 process.argv.push('--check');
 require('./tools/build.cjs');
 require('./tests/verify.cjs');
@@ -118,6 +132,6 @@ async function copyChecks(){
   await get('copy').onclick();assert.equal(copied,get('verbatim').value);
   context.navigator.clipboard=undefined;
   await get('copy').onclick();assert.equal(selected,'verbatim');assert.equal(get('prompt').open,true);
-  console.log('PASS',checks,'distinct mocked views, 12 interaction flows, 14 prompts, copy and fallback');
+  console.log('PASS',checks,'distinct mocked views, 20 interaction flows, 18 image records, copy and fallback, SVG and type controls');
 }
 copyChecks().catch(e=>{console.error(e);process.exitCode=1});

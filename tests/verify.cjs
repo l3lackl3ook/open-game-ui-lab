@@ -16,7 +16,7 @@ for(const dir of ['art','sprites'])for(const name of fs.readdirSync(dir)){
   bytes+=fs.statSync(file).size;
 }
 assert.equal(expected.size,0);
-assert.equal(sources.length,14);
+assert.equal(sources.length,18);
 assert.equal(sprites.length,89);
 for(const s of sources){
   const buf=fs.readFileSync(s.file);
@@ -53,7 +53,7 @@ const ratios=[contrast(label.text,label.surface),...Object.values(palettes).map(
 assert.ok(Math.min(...ratios)>=4.5);
 let links=0;
 const external=new Set();
-for(const dir of ['.','docs']){
+for(const dir of ['.','docs','fonts']){
   for(const file of fs.readdirSync(dir).filter(f=>f.endsWith('.md'))){
     const text=fs.readFileSync(path.join(dir,file),'utf8');
     for(const [,href] of text.matchAll(/\]\(([^)\s]+)\)/g)){

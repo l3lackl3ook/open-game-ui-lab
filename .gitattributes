@@ -1,0 +1,5 @@
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+fonts/**/OFL.txt -text

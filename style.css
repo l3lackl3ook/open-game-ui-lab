@@ -159,3 +159,31 @@ body.big #scene.mobile::before{background-size:auto 430px}
 @media(max-width:370px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){#scene .art-btn:active:enabled{transform:none}}
 @media(forced-colors:active){button,#scene .art-btn{border:2px solid ButtonText}.themes span{background:Canvas;color:CanvasText}}
+.strip{background:#19222f;color:#fffaf1;border-radius:12px;padding:12px 20px;margin:18px auto 0}
+.strip strong{font:700 1.08rem/1.6 "Chakra Petch",sans-serif}
+.strip a{padding:.55em .3em}
+.strip button{background:transparent}
+.extra{border-top:1px solid var(--line);padding-block:32px;scroll-margin-top:12px}
+#icon-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(132px,100%),1fr));gap:10px;margin:16px 0}
+.icon{display:grid;justify-items:center;align-content:center;gap:.6em;text-decoration:none;padding:16px 5px;border:1px solid var(--line);background:white;text-align:center;border-radius:10px}
+.icon:hover{border-color:var(--orange);color:var(--orange)}
+.workbench{display:grid;align-items:center;grid-template-columns:minmax(210px,1fr) 2fr;gap:24px;padding:16px;background:white;border-radius:16px;border:1px solid var(--line);margin:16px 0}
+#crest{background:#212936;border-radius:10px;display:grid;place-items:center;min-height:245px}
+#crest svg{width:min(230px,90%);height:auto}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fields select{width:100%;display:block;margin-top:.3em}
+.fields .solid{background:#1d2632}
+#try-text{display:block;width:100%;padding:.7em;border:1px solid #737784;border-radius:8px;font:inherit}
+#font-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:14px;margin:20px 0}
+#font-grid article{border-radius:14px;background:#18212b;color:#fcf5ea;display:grid;gap:16px;padding:22px}
+#font-grid article:nth-child(2){background:#143636;color:#eaffef}
+#font-grid article:nth-child(3){background:#492736;color:#fff2e0}
+#font-grid p{font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;line-height:1.7;font-kerning:none;white-space:pre-wrap}
+#font-grid .row{align-self:end}
+.big #font-grid p{font-size:3rem}
+#counter,.meter label{font-family:"Lab Score",sans-serif;font-weight:700;font-kerning:none}
+[data-theme=cozy] #scene h3,[data-theme=pastel] #scene h3,[data-theme=farm] #scene h3{font-family:Mali,sans-serif}
+[data-theme=scifi] #scene h3,[data-theme=rally] #scene h3,[data-theme=minimal] #scene h3{font-family:"Chakra Petch",sans-serif}
+@media(min-width:930px){.themes{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:730px){.workbench{grid-template-columns:minmax(0,1fr);gap:12px}.fields{gap:10px}}
+@media(max-width:440px){.fields{grid-template-columns:minmax(0,1fr)}.strip{padding:12px}.strip .row{gap:8px}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}

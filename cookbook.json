@@ -45,7 +45,8 @@
     {
       "file": "art/cozy-ui-kit.png",
       "themes": [
-        "cozy"
+        "cozy",
+        "farm"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -115,7 +116,8 @@
     {
       "file": "art/sci-fi-ui-kit.png",
       "themes": [
-        "scifi"
+        "scifi",
+        "frost"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -256,7 +258,8 @@
     {
       "file": "art/dark-fantasy-ui-kit.png",
       "themes": [
-        "dark"
+        "dark",
+        "port"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -366,7 +369,8 @@
     {
       "file": "art/minimal-competitive-ui-kit.png",
       "themes": [
-        "minimal"
+        "minimal",
+        "rally"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -392,6 +396,146 @@
         "sprites/minimal-disabled.png",
         "sprites/minimal-panel.png",
         "sprites/minimal-quest.png"
+      ]
+    },
+    {
+      "file": "art/rally-background.png",
+      "themes": [
+        "rally"
+      ],
+      "kind": "scene",
+      "use": "Race",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 609318,
+      "sha256": "af3c08b8307905cc10e194054593fa88011cfe3f3570d532b4ab207b21fbe6c8",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the minimal component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        0,
+        0,
+        768,
+        512
+      ]
+    },
+    {
+      "file": "art/farm-background.png",
+      "themes": [
+        "farm"
+      ],
+      "kind": "scene",
+      "use": "Harvest",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 715411,
+      "sha256": "682d2763f013a692ebd17d7047e17cb938282a1e701a3509732f13daf0443e72",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the cozy component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        768,
+        0,
+        1536,
+        512
+      ]
+    },
+    {
+      "file": "art/frost-background.png",
+      "themes": [
+        "frost"
+      ],
+      "kind": "scene",
+      "use": "Survival",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 638435,
+      "sha256": "aff13648201a9ad7b6c9e2f10257d66df15a94806ab8c94161ef5a2459dceba3",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the scifi component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        0,
+        512,
+        768,
+        1024
+      ]
+    },
+    {
+      "file": "art/port-background.png",
+      "themes": [
+        "port"
+      ],
+      "kind": "scene",
+      "use": "Port",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 716091,
+      "sha256": "a9041bddccdcc4eb40f3a58998b4fb25342eb1a89faaba137390fbf1b175b2db",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the dark component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        768,
+        512,
+        1536,
+        1024
       ]
     },
     {
@@ -428,7 +572,9 @@
       "themes": [
         "cozy",
         "scifi",
-        "pixel"
+        "pixel",
+        "farm",
+        "frost"
       ],
       "kind": "wide",
       "use": "Large action buttons",

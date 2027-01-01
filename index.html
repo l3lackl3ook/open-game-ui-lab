@@ -4,9 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Open Game UI Lab · ตัวอย่างหน้าจอเกมและชุดภาพ</title>
+  <title>Open Game UI Lab · Free Thai &amp; English game UI, SVG icons and fonts</title>
+  <meta name="description" content="Free game UI kit with 10 themes, 85 transparent PNGs, 36 original icons, 10,368 SVG badge combinations, and three Thai &amp; English fonts. ทดลอง UI เกมและดาวน์โหลดฟรี">
+  <link rel="canonical" href="https://l3lackl3ook.github.io/open-game-ui-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open Game UI Lab · Free game UI assets">
+  <meta property="og:description" content="Try 10 Thai and English game themes, build a badge and download transparent sprites, editable SVGs and score fonts.">
+  <meta property="og:url" content="https://l3lackl3ook.github.io/open-game-ui-lab/">
+  <meta property="og:image" content="https://l3lackl3ook.github.io/open-game-ui-lab/showcase/six-designs.png">
+  <meta property="og:image:alt" content="Illustrations for Thai storybook, sci-fi, pixel RPG, gothic, arcade and puzzle interfaces">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
   <script defer src="catalog.js"></script>
+  <script defer src="badges.js"></script>
+  <script defer src="library.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -15,7 +27,10 @@
   <div class="wrap row">
     <h1 lang="en"><span class="cross" aria-hidden="true"></span>Open Game UI Lab</h1>
     <nav aria-label="Resources" class="row">
-      <a href="#library" data-en="Assets">ชิ้นภาพ</a>
+      <a href="#library">PNG / JPG</a>
+      <a href="#vectors" data-en="SVG icons">ไอคอน SVG</a>
+      <a href="#builder" data-en="Badges">ตราเกม</a>
+      <a href="#fonts" data-en="Fonts">ฟอนต์</a>
       <a href="docs/cookbook.md" data-en="Cookbook">คู่มือพรอมป์</a>
       <a href="RESEARCH.md" data-en="Research">งานวิจัย</a>
       <button id="lang" lang="en">English</button>
@@ -23,6 +38,15 @@
   </div>
 </header>
 <main class="wrap">
+  <section class="strip row">
+    <strong data-en="10 themes · 85 PNGs · 36 SVG icons · 3 fonts">10 แนวเกม · 85 PNG · 36 ไอคอน SVG · 3 ฟอนต์</strong>
+    <div class="row">
+      <a href="https://github.com/l3lackl3ook/open-game-ui-lab/releases/latest" data-en="Free ZIP packs ↓">ดาวน์โหลด ZIP ฟรี ↓</a>
+      <a href="showcase/six-designs.png" download data-en="Poster ↓">ภาพรวม 6 แบบ ↓</a>
+      <button id="share" data-en="Share">แชร์</button>
+    </div>
+  </section>
+  <p id="share-status" role="status"></p>
   <noscript>เปิด JavaScript เพื่อทดลองใช้ หรือดู <a href="README.md">README</a> · JavaScript is required for live previews.</noscript>
   <div class="row filters">
     <h2 data-en="Choose a style">เลือกสไตล์เกม</h2>
@@ -76,7 +100,7 @@
     </div>
     <section id="library">
       <div class="row">
-        <h2 data-en="Reusable assets">ชิ้นภาพพร้อมใช้</h2>
+        <h2 data-en="PNG sprites &amp; JPG frames">ชิ้นภาพ PNG และเฟรม JPG</h2>
         <div class="row">
           <label><span data-en="Show">แสดง</span> <select id="kind">
             <option value="all" data-en="All components">ทุกประเภท</option>
@@ -93,6 +117,49 @@
       <p><a href="ASSETS-LICENSE.md" lang="en">Art · CC BY 4.0</a> · <a href="LICENSE" lang="en">Code · MIT</a> · <a href="cookbook.json" download lang="en">Prompt JSON ↓</a> · <a href="docs/tokens.json" download lang="en">Design tokens ↓</a></p>
     </section>
   </div>
+  <section id="vectors" class="extra">
+    <div class="row">
+      <h2 data-en="36 original SVG icons">ไอคอน SVG ต้นฉบับ 36 รูป</h2>
+      <label><span data-en="Category">หมวด</span> <select id="category-filter">
+        <option value="all" data-en="All six categories">ทั้ง 6 หมวด</option>
+        <option value="navigation" data-en="Navigation">การนำทาง</option>
+        <option value="status" data-en="Status">สถานะ</option>
+        <option value="inventory" data-en="Inventory">คลังของ</option>
+        <option value="combat" data-en="Combat">การต่อสู้</option>
+        <option value="world" data-en="World">โลกในเกม</option>
+        <option value="controls" data-en="Controls">การควบคุม</option>
+      </select></label>
+    </div>
+    <p class="note" data-en="Download an editable 24 × 24 line icon. The artwork uses currentColor and contains no bitmap or lettering.">เลือกไอคอนเพื่อโหลดไฟล์เวกเตอร์ 24 × 24 แก้สีด้วย currentColor ไม่มีภาพบิตแมปหรือตัวอักษรฝัง</p>
+    <div id="icon-list"></div>
+    <a href="VECTORS.md" data-en="SVG guide &amp; credit">คู่มือ SVG และเครดิต</a> · <a href="vectors/index.json" download>SVG JSON ↓</a>
+  </section>
+  <section id="builder" class="extra">
+    <h2 data-en="Build a badge · 10,368 combinations">สร้างตราเกม · ผสมได้ 10,368 แบบ</h2>
+    <p class="note" data-en="36 base icons × 12 frames × 4 ornaments × 6 ranks. Each rank adds a pip as well as a color change.">36 ไอคอน × 12 กรอบ × 4 เครื่องประดับ × 6 ระดับ แต่ละระดับมีจำนวนจุดและสีต่างกัน</p>
+    <div class="workbench">
+      <div id="crest"></div>
+      <div class="fields">
+        <label><span data-en="Symbol">สัญลักษณ์</span><select id="symbol"></select></label>
+        <label><span data-en="Frame">กรอบ</span><select id="frame"></select></label>
+        <label><span data-en="Ornament">เครื่องประดับ</span><select id="ornament"></select></label>
+        <label><span data-en="Rank">ระดับ</span><select id="rank"></select></label>
+        <a class="solid download" id="one-badge" download data-en="Download badge SVG ↓">ดาวน์โหลดตรา SVG ↓</a>
+        <a class="download" href="https://github.com/l3lackl3ook/open-game-ui-lab/releases/latest/download/game-badges.zip" data-en="All 10,368 · ZIP ↓">ทั้ง 10,368 แบบ · ZIP ↓</a>
+      </div>
+    </div>
+    <p><a href="ASSETS-LICENSE.md" data-en="Credit the artwork under CC BY 4.0">ระบุเครดิตงานภาพตาม CC BY 4.0</a></p>
+  </section>
+  <section class="extra" id="fonts">
+    <h2 data-en="Thai &amp; English game fonts · TTF">ฟอนต์เกมไทยและอังกฤษ · TTF</h2>
+    <p class="note" data-en="Lab Score adapts Chakra Petch with redrawn Western digits and fixed widths per numeral system. Download each font with its OFL license.">Lab Score ดัดแปลงจาก Chakra Petch วาดเลข 0–9 ใหม่และกำหนดความกว้างคงที่ภายในชุดตัวเลขไทยและสากล โหลดฟอนต์พร้อมสัญญาอนุญาต OFL</p>
+    <label><span data-en="Try your label">ลองพิมพ์ข้อความ</span>
+      <input id="try-text" maxlength="160" value="คะแนน ๐๑๒๓๔๕ · SCORE 012345">
+    </label>
+    <div id="font-grid"></div>
+    <a href="fonts/README.md" data-en="Font credits and usage">วิธีใช้และที่มาฟอนต์</a> ·
+    <a href="https://github.com/l3lackl3ook/open-game-ui-lab/releases/latest/download/game-fonts.zip" data-en="Fonts + licenses ZIP ↓">โหลดฟอนต์พร้อมสิทธิ์ ZIP ↓</a>
+  </section>
   <section class="type">
     <div>
       <h2 data-en="Thai & Latin type test">ทดสอบอักษรไทยและละติน</h2>
@@ -108,7 +175,7 @@
   </section>
 </main>
 <footer class="wrap row" lang="en"><span>Open Game UI Lab · Artwork generated with ImageGen</span>
-  <div class="row"><a href="README.md">README</a><a href="QA.md">QA</a><a href="CONTRIBUTING.md">Contribute</a></div>
+  <div class="row"><a href="https://github.com/l3lackl3ook/open-game-ui-lab">GitHub</a><a href="README.md">README</a><a href="QA.md">QA</a><a href="CONTRIBUTING.md">Contribute</a></div>
 </footer>
 </body>
 </html>

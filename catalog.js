@@ -28,7 +28,8 @@ const catalog = {
     {
       "file": "art/cozy-ui-kit.png",
       "themes": [
-        "cozy"
+        "cozy",
+        "farm"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -98,7 +99,8 @@ const catalog = {
     {
       "file": "art/sci-fi-ui-kit.png",
       "themes": [
-        "scifi"
+        "scifi",
+        "frost"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -239,7 +241,8 @@ const catalog = {
     {
       "file": "art/dark-fantasy-ui-kit.png",
       "themes": [
-        "dark"
+        "dark",
+        "port"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -349,7 +352,8 @@ const catalog = {
     {
       "file": "art/minimal-competitive-ui-kit.png",
       "themes": [
-        "minimal"
+        "minimal",
+        "rally"
       ],
       "kind": "kit",
       "use": "Control states and trim",
@@ -375,6 +379,146 @@ const catalog = {
         "sprites/minimal-disabled.png",
         "sprites/minimal-panel.png",
         "sprites/minimal-quest.png"
+      ]
+    },
+    {
+      "file": "art/rally-background.png",
+      "themes": [
+        "rally"
+      ],
+      "kind": "scene",
+      "use": "Race",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 609318,
+      "sha256": "af3c08b8307905cc10e194054593fa88011cfe3f3570d532b4ab207b21fbe6c8",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the minimal component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        0,
+        0,
+        768,
+        512
+      ]
+    },
+    {
+      "file": "art/farm-background.png",
+      "themes": [
+        "farm"
+      ],
+      "kind": "scene",
+      "use": "Harvest",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 715411,
+      "sha256": "682d2763f013a692ebd17d7047e17cb938282a1e701a3509732f13daf0443e72",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the cozy component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        768,
+        0,
+        1536,
+        512
+      ]
+    },
+    {
+      "file": "art/frost-background.png",
+      "themes": [
+        "frost"
+      ],
+      "kind": "scene",
+      "use": "Survival",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 638435,
+      "sha256": "aff13648201a9ad7b6c9e2f10257d66df15a94806ab8c94161ef5a2459dceba3",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the scifi component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        0,
+        512,
+        768,
+        1024
+      ]
+    },
+    {
+      "file": "art/port-background.png",
+      "themes": [
+        "port"
+      ],
+      "kind": "scene",
+      "use": "Port",
+      "reserve": "Left third",
+      "prompt": "Make a completely original high resolution LANDSCAPE 3:2 PNG contact sheet for a licensed game background pack. A perfect 2 by 2 grid, exactly four equal 3:2 landscape illustrations. Four full-bleed tiles must meet EXACTLY at the horizontal and vertical center of the canvas. Edge-to-edge without ANY border, margin, label or gutter. Each illustration is a separate game menu scene: key subject on the RIGHT 55 percent of EACH CELL with a dark calm LEFT THIRD reserved for live buttons. Top left: a cinematic rally racing game, low angle under sodium lights, dramatic turquoise vintage rally coupe power sliding past a mountain pass, burnt orange sunset and dust. No logos. Top right: a bright farming simulation game, charming soft gouache, a red barn by a pumpkin patch and a joyful buff hen at right, forest green shadow on left. Bottom left: a cozy atmospheric survival exploration game, an isolated yellow tent near a glacial lake under an aurora, from an evergreen forest shadow looking to the right. Bottom right: a historical city builder strategy game, exquisitely painted isometric walled sandstone port city with brass domes and blue sails on a cliff at golden hour, deep blue ocean on left. Each quadrant has an intentionally different game visual style. No typography, text, numbers, logos, boards, UI chrome, characters of writing, captions, signs, known IP, or commercial brands anywhere. No external references.",
+      "date": "2027-01-01",
+      "tool": "Codex ImageGen",
+      "model": null,
+      "seed": null,
+      "references": [],
+      "transparent_background": false,
+      "width": 768,
+      "height": 512,
+      "aspect": "3:2",
+      "bytes": 716091,
+      "sha256": "a9041bddccdcc4eb40f3a58998b4fb25342eb1a89faaba137390fbf1b175b2db",
+      "limitation": "One quadrant of a four-scene sheet. At 768 × 512 avoid scaling up for print. Uses the dark component kit.",
+      "license": "CC-BY-4.0",
+      "outputs": [],
+      "sourceSheet": {
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3538fb82b6bd2871439a04f35b35879f53a0a4595a138cffccd375b1be6fa1c1"
+      },
+      "rect": [
+        768,
+        512,
+        1536,
+        1024
       ]
     },
     {
@@ -411,7 +555,9 @@ const catalog = {
       "themes": [
         "cozy",
         "scifi",
-        "pixel"
+        "pixel",
+        "farm",
+        "frost"
       ],
       "kind": "wide",
       "use": "Large action buttons",
@@ -492,6 +638,34 @@ const catalog = {
         "#f5f5e8",
         "#434f61",
         "#879594"
+      ],
+      "rally": [
+        "#28191c",
+        "#ffa452",
+        "#fff0d6",
+        "#25998c",
+        "#693a26"
+      ],
+      "farm": [
+        "#16332a",
+        "#ffe291",
+        "#fff3ca",
+        "#ba5336",
+        "#7a994e"
+      ],
+      "frost": [
+        "#0d1f35",
+        "#88f0e2",
+        "#ecfdff",
+        "#ffbe52",
+        "#285b80"
+      ],
+      "port": [
+        "#0b2840",
+        "#f2d091",
+        "#e2fcff",
+        "#c36f2f",
+        "#39608e"
       ]
     },
     "sliceCenters": {
@@ -514,6 +688,302 @@ const catalog = {
         138
       ]
     }
+  },
+  "icons": [
+    {
+      "path": "vectors/navigation/home.svg",
+      "category": "navigation",
+      "name": "Home",
+      "th": "หน้าหลัก",
+      "sha256": "05ca0fbc03e1d1ef051c041f8b12dc3acd4be0d1ac2dd3a7168f9222499bf010",
+      "body": "<path d=\"M2.5 11 11 3.6Q12 2.7 13 3.6L21.5 11 M5 9V19.5Q5 21 6.5 21H9V16A3 3 0 0 1 15 16V21H17.5Q19 21 19 19.5V9\"/>"
+    },
+    {
+      "path": "vectors/navigation/back.svg",
+      "category": "navigation",
+      "name": "Go back",
+      "th": "ย้อนกลับ",
+      "sha256": "338891292d7f1554f927440e8b27090d3b98442a7a715200c435d33056da078a",
+      "body": "<path d=\"M10 4 2.5 11.5 10 19V14.5H14Q19 14.5 21 19V15Q21 8.5 14 8.5H10Z\"/>"
+    },
+    {
+      "path": "vectors/navigation/exit.svg",
+      "category": "navigation",
+      "name": "Leave game",
+      "th": "ออกจากเกม",
+      "sha256": "c60cd123d6f0e265c514f6e09ab68b273eb4b17083146414f9e53c1f6c284a58",
+      "body": "<path d=\"M11 8V4H4Q2.5 4 2.5 5.5V18.5Q2.5 20 4 20H11V16 M8 12H21.5 M17.5 8 21.5 12 17.5 16\"/>"
+    },
+    {
+      "path": "vectors/navigation/compass.svg",
+      "category": "navigation",
+      "name": "Compass",
+      "th": "เข็มทิศ",
+      "sha256": "58bcbb106846f5e5964a7eda6ff3dfb75030e9d31b0cf670f7536a2422392db2",
+      "body": "<path d=\"M15.8 8.2 13.5 13.5 8.2 15.8 10.5 10.5Z M12 3V5 M12 19V21 M3 12H5 M19 12H21\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"9\"/>"
+    },
+    {
+      "path": "vectors/navigation/journal.svg",
+      "category": "navigation",
+      "name": "Quest journal",
+      "th": "บันทึกภารกิจ",
+      "sha256": "5caa2355b46fc5415d47029b4894d9b43933c4b9aa3c1fd672687609e08390e4",
+      "body": "<path d=\"M5.5 18H20V3H6Q3.5 3 3.5 5.5V19.5Q3.5 18 5.5 18Z M3.5 19.5Q3.5 21 5.5 21H20 M8 3V13L11 10.5 14 13V3\"/>"
+    },
+    {
+      "path": "vectors/navigation/settings.svg",
+      "category": "navigation",
+      "name": "Settings",
+      "th": "ตั้งค่า",
+      "sha256": "2fbfe1d270bb964b5a264a6e79fcdc49509738ae648a26dc959a0f584be628ef",
+      "body": "<path d=\"M3 6H6 M11 6H21 M3 12H13 M18 12H21 M3 18H6 M11 18H21\"/>\n  <circle cx=\"8.5\" cy=\"6\" r=\"2.25\"/>\n  <circle cx=\"15.5\" cy=\"12\" r=\"2.25\"/>\n  <circle cx=\"8.5\" cy=\"18\" r=\"2.25\"/>"
+    },
+    {
+      "path": "vectors/status/health.svg",
+      "category": "status",
+      "name": "Health",
+      "th": "พลังชีวิต",
+      "sha256": "87beea95dee204be7478aba42153cc62231409efa53b9d5941a5805b4e96f555",
+      "body": "<path d=\"M12 21C8 17.5 2.4 13.6 2.4 8.8A5 5 0 0 1 12 6.8 5 5 0 0 1 21.6 8.8C21.6 13.6 16 17.5 12 21Z M7 11.8H9.5L11 9.6 13 14 14.5 11.8H17\"/>"
+    },
+    {
+      "path": "vectors/status/energy.svg",
+      "category": "status",
+      "name": "Energy",
+      "th": "พลังงาน",
+      "sha256": "7dca532912dc0011f1bd36928c1aa672d0d5111f43f456987ada28725922e909",
+      "body": "<path d=\"M13.5 2.5 4.5 13.5H10.5L9.5 21.5 19.5 10H13Z\"/>"
+    },
+    {
+      "path": "vectors/status/mana.svg",
+      "category": "status",
+      "name": "Mana",
+      "th": "พลังเวท",
+      "sha256": "69b1dd3ae578e0f8f3c37b8f1c4a8a4601e435b45cfa3e746f691d8fef6652c5",
+      "body": "<path d=\"M12 2.5C9.5 6.2 5 10.3 5 14A7 7 0 0 0 19 14C19 10.3 14.5 6.2 12 2.5Z M9 14Q9 17 12 17\"/>"
+    },
+    {
+      "path": "vectors/status/guard.svg",
+      "category": "status",
+      "name": "Armor",
+      "th": "เกราะป้องกัน",
+      "sha256": "691d0d35f6e018571f04470caaf526ec40ed2879e8ab259089bfb1c5d9aa6282",
+      "body": "<path d=\"M12 2.5 20 5.5V11Q20 17.5 12 21.5 4 17.5 4 11V5.5Z M12 7 15 11 12 15 9 11Z\"/>"
+    },
+    {
+      "path": "vectors/status/timer.svg",
+      "category": "status",
+      "name": "Time left",
+      "th": "เวลาที่เหลือ",
+      "sha256": "a8dcfa0d9093acbdebb064df50ef179edb55266ecbc7a1496b1aec1dc28b5f10",
+      "body": "<path d=\"M5 3H19 M5 21H19 M7 3V6Q7 9 11.5 12 7 15 7 18V21 M17 3V6Q17 9 12.5 12 17 15 17 18V21 M10.5 17.5H13.5\"/>"
+    },
+    {
+      "path": "vectors/status/rank.svg",
+      "category": "status",
+      "name": "Rank",
+      "th": "อันดับ",
+      "sha256": "1429a23843e32b8f2ef0255cf90d24a54283596640dc9e60f1a5f3934b3fa001",
+      "body": "<path d=\"M5 16 2.5 7 8.5 10 12 4 15.5 10 21.5 7 19 16Z M6 19.5H18\"/>"
+    },
+    {
+      "path": "vectors/inventory/pack.svg",
+      "category": "inventory",
+      "name": "Backpack",
+      "th": "กระเป๋าเป้",
+      "sha256": "dfbb1fc25b464338c4a34467cdc7501e74a8b15fd7d0c00c02c9cca7c85c7706",
+      "body": "<path d=\"M9 5V4A1.5 1.5 0 0 1 10.5 2.5H13.5A1.5 1.5 0 0 1 15 4V5 M4 17V12Q4 5.5 10 5.5H14Q20 5.5 20 12V17Q20 21 16 21H8Q4 21 4 17Z M8 21V15Q8 13.5 9.5 13.5H14.5Q16 13.5 16 15V21 M10 9.5H14\"/>"
+    },
+    {
+      "path": "vectors/inventory/potion.svg",
+      "category": "inventory",
+      "name": "Potion",
+      "th": "ขวดยา",
+      "sha256": "26247c9464cd8f7a64ad3a583e42ee240d6be40851578a5213b92675433bc932",
+      "body": "<path d=\"M8 3H16V6H8Z M9.5 6V9A6.5 6.5 0 1 0 14.5 9V6 M5.5 14Q8.5 12.5 12 14.5T18.5 14\"/>"
+    },
+    {
+      "path": "vectors/inventory/key.svg",
+      "category": "inventory",
+      "name": "Key",
+      "th": "กุญแจ",
+      "sha256": "11c43848077c06018f815152f619132c4e9e5ec58cb7c670a28aa25168890e3d",
+      "body": "<path d=\"M12.5 8.5 21.5 17.5 18 21 15 18 12.5 18.5 12.5 15.5 9 12 M6.5 7H7\"/>\n  <circle cx=\"8\" cy=\"8\" r=\"4.75\"/>"
+    },
+    {
+      "path": "vectors/inventory/chest.svg",
+      "category": "inventory",
+      "name": "Treasure chest",
+      "th": "หีบสมบัติ",
+      "sha256": "944417b40e8e4c42fe0f7953b6fa14f646e2fb1b44867133836de06a4c79b293",
+      "body": "<path d=\"M3 11V9Q3 5 7 5H17Q21 5 21 9V11 M3 11V18Q3 19.5 4.5 19.5H19.5Q21 19.5 21 18V11 M3 11H9.5V15H14.5V11H21 M7 5V11 M17 5V11\"/>"
+    },
+    {
+      "path": "vectors/inventory/gem.svg",
+      "category": "inventory",
+      "name": "Gem",
+      "th": "อัญมณี",
+      "sha256": "1fce12540f94b3ba0aa04656ecffe61b77d4f91d78f90b3cab395c10b864be68",
+      "body": "<path d=\"M2.5 9 7 4H17L21.5 9 12 20.5Z M2.5 9H21.5 M10 4 8 9 12 20.5 16 9 14 4\"/>"
+    },
+    {
+      "path": "vectors/inventory/coin.svg",
+      "category": "inventory",
+      "name": "Coin",
+      "th": "เหรียญ",
+      "sha256": "e802894abfd9833aaa6e945ef412351a7c85319e4482605ff07069ff867e6119",
+      "body": "<path d=\"M12 6.5 16 12 12 17.5 8 12Z\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"9\"/>"
+    },
+    {
+      "path": "vectors/combat/sword.svg",
+      "category": "combat",
+      "name": "Sword",
+      "th": "ดาบ",
+      "sha256": "4e426f461948cf1b3c2e006bc66a2088b74cef1955dfe5bbdd4a9e427d48863b",
+      "body": "<path d=\"M7 13 16.5 3.5 21 3 20.5 7.5 11 17 M5 11 13 19 M9 15 4 20 M2.5 18.5 5.5 21.5\"/>"
+    },
+    {
+      "path": "vectors/combat/bow.svg",
+      "category": "combat",
+      "name": "Bow and arrow",
+      "th": "ธนูและลูกศร",
+      "sha256": "6d1ebbfb7f1b20223827431be9598d7cda0a62039ddc5a66ddf4fb33028b88bf",
+      "body": "<path d=\"M3 4Q19 5 20 21 M3 4 6 18 20 21 M3 21 21 3 M16 3H21V8\"/>"
+    },
+    {
+      "path": "vectors/combat/axe.svg",
+      "category": "combat",
+      "name": "Battle axe",
+      "th": "ขวานศึก",
+      "sha256": "d3ed84874ea979a7560bef54b80fe7137cba234e312d4059f9d89380e3a6e0cd",
+      "body": "<path d=\"M3 21 14 10 M5.5 5.5 12 12 M8 8 13 3Q14 7.5 21 8.5 20.5 14.5 15 17L14 14 11 11\"/>"
+    },
+    {
+      "path": "vectors/combat/flame.svg",
+      "category": "combat",
+      "name": "Fire attack",
+      "th": "โจมตีด้วยไฟ",
+      "sha256": "85b9c98aec09643235b1fe8565de893285c19354b43828a8e6b849698e260951",
+      "body": "<path d=\"M8.5 20.5Q4 18.5 4 14C4 11 6 9 8.5 7.5L9 11Q13 8 12 2.5 17 5.5 17 11L19 9.5Q22.5 17 15.5 20.5C16 17.5 14 16 12 14 10 16 8 17.5 8.5 20.5Z\"/>"
+    },
+    {
+      "path": "vectors/combat/aim.svg",
+      "category": "combat",
+      "name": "Aim",
+      "th": "เล็งเป้า",
+      "sha256": "0cde3dde71f3a09712f7f6a9fc0b8d1d5479805f5a660c22bd726ed834caac61",
+      "body": "<path d=\"M12 2V7 M12 17V22 M2 12H7 M17 12H22\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"7.5\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"1.4\"/>"
+    },
+    {
+      "path": "vectors/combat/wand.svg",
+      "category": "combat",
+      "name": "Magic wand",
+      "th": "คทาเวท",
+      "sha256": "535fc91010a12861193ec03a09b5813bc891a49a00643fbf8f2737bb20a72ef6",
+      "body": "<path d=\"M3 18 11.5 9.5 14.5 12.5 6 21Z M9 12 12 15 M16 3V8 M13.5 5.5H18.5 M19.5 13.5V17.5 M17.5 15.5H21.5 M6 3.5V6.5 M4.5 5H7.5\"/>"
+    },
+    {
+      "path": "vectors/world/flag.svg",
+      "category": "world",
+      "name": "Checkpoint",
+      "th": "จุดตรวจ",
+      "sha256": "a4f6b4380545a79ccb5ed8495f5fa54cf2e949a2c324eabb2a198b0eaf00c022",
+      "body": "<path d=\"M5 21V4Q9 1.5 13 4 16.5 6.5 20 4V13Q16.5 15.5 13 13 9 10.5 5 13 M2.5 21H8\"/>"
+    },
+    {
+      "path": "vectors/world/map.svg",
+      "category": "world",
+      "name": "Map",
+      "th": "แผนที่",
+      "sha256": "3767a43c1f8dfa62b39186aa5736e706e9bdd2c8a060c66eaf87ae3a15e7cbd4",
+      "body": "<path d=\"M3 6 9 3 15 6 21 3V18L15 21 9 18 3 21Z M9 3V18 M15 6V21\"/>"
+    },
+    {
+      "path": "vectors/world/camp.svg",
+      "category": "world",
+      "name": "Campsite",
+      "th": "จุดตั้งแคมป์",
+      "sha256": "04b0f86c2153f957db664f190d2cfe76c0066d6c4a6861b2231c5538338fda5a",
+      "body": "<path d=\"M10 3 21.5 20H2.5L14 3 M8 20 12 13 16 20\"/>"
+    },
+    {
+      "path": "vectors/world/peaks.svg",
+      "category": "world",
+      "name": "Mountains",
+      "th": "ภูเขา",
+      "sha256": "6e4b3344186af0d059725bfbd4a0d8835341b66278f3892eb49a6c2629e21d89",
+      "body": "<path d=\"M2 19 10 5 18 19Z M13.5 11 16 7.5 22 19H18 M6 12 9 13 11 11 14 12\"/>"
+    },
+    {
+      "path": "vectors/world/night.svg",
+      "category": "world",
+      "name": "Night",
+      "th": "กลางคืน",
+      "sha256": "09d8a4e2c31bc33ba3c1a91bc0c1ef5825f0cfe3eca5b806b6d1446021255379",
+      "body": "<path d=\"M13 3A9.2 9.2 0 1 0 21 14Q14.5 16.5 11.8 11 10 7.5 13 3Z M18.5 3.5V9 M15.75 6.25H21.25\"/>"
+    },
+    {
+      "path": "vectors/world/portal.svg",
+      "category": "world",
+      "name": "Portal",
+      "th": "ประตูมิติ",
+      "sha256": "f65be20c17b3e4c98465a8767b46f240359c1e1a63af19b8c32281c1c8a2eec1",
+      "body": "<path d=\"M3 20.5H21 M5 20.5V9.5A7 7 0 0 1 19 9.5V20.5 M9 20.5V10A3 3 0 0 1 15 10V20.5 M5 14H9 M15 14H19\"/>"
+    },
+    {
+      "path": "vectors/controls/play.svg",
+      "category": "controls",
+      "name": "Play",
+      "th": "เล่น",
+      "sha256": "c82b925ea828357e3672305fc5f51619608cca696d631b0958011e8b4129a18b",
+      "body": "<path d=\"M6 4.5Q6 2.5 8 3.5L20 11Q21.5 12 20 13L8 20.5Q6 21.5 6 19.5Z\"/>"
+    },
+    {
+      "path": "vectors/controls/pause.svg",
+      "category": "controls",
+      "name": "Pause",
+      "th": "หยุดชั่วคราว",
+      "sha256": "8e8f627576877a3b1f7657ae7aac34108282d086cf533166e30acdcf2f6386d4",
+      "body": "<rect x=\"5.5\" y=\"4\" width=\"4\" height=\"16\" rx=\"1.25\"/>\n  <rect x=\"14.5\" y=\"4\" width=\"4\" height=\"16\" rx=\"1.25\"/>"
+    },
+    {
+      "path": "vectors/controls/retry.svg",
+      "category": "controls",
+      "name": "Retry",
+      "th": "ลองใหม่",
+      "sha256": "a622a3cd3b9790481d27dc3a83a85b5c0256c383568ddcad0562fde152e7a992",
+      "body": "<path d=\"M4 10A8.2 8.2 0 1 1 5.5 17 M3 4.5 4 10 9.5 9\"/>"
+    },
+    {
+      "path": "vectors/controls/sound.svg",
+      "category": "controls",
+      "name": "Sound on",
+      "th": "เปิดเสียง",
+      "sha256": "1e86a48fb76e3132c7fd6fd45cf9ac679a295a64faa2a78ead2099d4768d2ca2",
+      "body": "<path d=\"M3 9H7L12 4.5V19.5L7 15H3Z M15.5 8.5Q18.5 12 15.5 15.5 M18 5.5Q24 12 18 18.5\"/>"
+    },
+    {
+      "path": "vectors/controls/mute.svg",
+      "category": "controls",
+      "name": "Mute",
+      "th": "ปิดเสียง",
+      "sha256": "af3e771d1f18745ac205d96e527fb7d03cb3a2f5639ab7cc97cbb1acc3009447",
+      "body": "<path d=\"M3 9H7L12 4.5V19.5L7 15H3Z M16 9.5 21 14.5 M16 14.5 21 9.5\"/>"
+    },
+    {
+      "path": "vectors/controls/gamepad.svg",
+      "category": "controls",
+      "name": "Controller",
+      "th": "จอยเกม",
+      "sha256": "c22a013cf64580b9652c4adb5fe273cba0289570e5054bb753b836ca57278b28",
+      "body": "<path d=\"M8 5.5H16Q20 5.5 21 11L22 16Q22.5 18.5 20 18.5 18 18.5 15.5 15.5H8.5Q6 18.5 4 18.5 1.5 18.5 2 16L3 11Q4 5.5 8 5.5Z M6 10.5H10 M8 8.5V12.5 M14.5 11.5H14.7 M17 9.5H17.2\"/>"
+    }
+  ],
+  "reuse": {
+    "rally": "minimal",
+    "farm": "cozy",
+    "frost": "scifi",
+    "port": "dark"
   },
   "sprites": [
     {
