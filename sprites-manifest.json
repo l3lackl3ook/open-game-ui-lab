@@ -1,0 +1,1866 @@
+[
+  {
+    "theme": "cozy",
+    "name": "primary",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      12,
+      24,
+      275,
+      193
+    ],
+    "width": 263,
+    "height": 169,
+    "alpha_bbox": [
+      12,
+      15,
+      257,
+      156
+    ],
+    "has_alpha": true,
+    "sha256": "c0fefa6c8d1a8c7df400a523c7ed3eb1cfdfed5b272edb67e39cd7838ba9f332",
+    "path": "sprites/cozy-primary.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "hover",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      277,
+      24,
+      520,
+      193
+    ],
+    "width": 243,
+    "height": 169,
+    "alpha_bbox": [
+      0,
+      14,
+      242,
+      156
+    ],
+    "has_alpha": true,
+    "sha256": "4803913d6e69cf851a2c7a21fe217be87167096a0417aad52f76b29f549e364f",
+    "path": "sprites/cozy-hover.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "pressed",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      522,
+      24,
+      767,
+      193
+    ],
+    "width": 245,
+    "height": 169,
+    "alpha_bbox": [
+      1,
+      14,
+      240,
+      156
+    ],
+    "has_alpha": true,
+    "sha256": "5daade7ad9e8548e427b0ce5060e0f53db6695a2326deb89f00fd20faeef3f8e",
+    "path": "sprites/cozy-pressed.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "secondary",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      770,
+      24,
+      1019,
+      193
+    ],
+    "width": 249,
+    "height": 169,
+    "alpha_bbox": [
+      0,
+      14,
+      242,
+      155
+    ],
+    "has_alpha": true,
+    "sha256": "7ad40f0d0d18c5ec17d6d134ff72bbfc753b29e99adc9ef564a5ebcb275182c6",
+    "path": "sprites/cozy-secondary.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "secondary-hover",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1020,
+      24,
+      1267,
+      193
+    ],
+    "width": 247,
+    "height": 169,
+    "alpha_bbox": [
+      0,
+      14,
+      244,
+      156
+    ],
+    "has_alpha": true,
+    "sha256": "1c053539889a57ab6a9dd1565cb6cc782982649f5cbebd0f3a2049ba4337fbf0",
+    "path": "sprites/cozy-secondary-hover.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "disabled",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1270,
+      24,
+      1525,
+      193
+    ],
+    "width": 255,
+    "height": 169,
+    "alpha_bbox": [
+      0,
+      14,
+      241,
+      156
+    ],
+    "has_alpha": true,
+    "sha256": "5362d57a009cacd740eb3b6a0975c26a138f0786fac9182aaa5650c8007edabd",
+    "path": "sprites/cozy-disabled.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "panel",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      36,
+      204,
+      557,
+      591
+    ],
+    "width": 521,
+    "height": 387,
+    "alpha_bbox": [
+      13,
+      7,
+      510,
+      379
+    ],
+    "has_alpha": true,
+    "sha256": "1863b70a57a6406e1e01983baccd7ad5e3f6e67d6cfa8a38978c7ad43218aa10",
+    "path": "sprites/cozy-panel.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "panel-narrow",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      563,
+      204,
+      850,
+      593
+    ],
+    "width": 287,
+    "height": 389,
+    "alpha_bbox": [
+      9,
+      6,
+      279,
+      381
+    ],
+    "has_alpha": true,
+    "sha256": "83e2e8be1034b91adae7015ff62f39d284d758fbaab482d761fbcadde1daac20",
+    "path": "sprites/cozy-panel-narrow.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "pause",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      957,
+      220,
+      1132,
+      437
+    ],
+    "width": 175,
+    "height": 217,
+    "alpha_bbox": [
+      11,
+      7,
+      166,
+      207
+    ],
+    "has_alpha": true,
+    "sha256": "03a289fde277891a7ca1571d16ba36d131573b479a7ba043a5e450b9ee014887",
+    "path": "sprites/cozy-pause.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "settings",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1188,
+      216,
+      1354,
+      435
+    ],
+    "width": 166,
+    "height": 219,
+    "alpha_bbox": [
+      0,
+      11,
+      154,
+      211
+    ],
+    "has_alpha": true,
+    "sha256": "3cad8d144017b08e9658f05659657bfdb83acd0ca1a97976e037dcce81d31866",
+    "path": "sprites/cozy-settings.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "home",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      867,
+      432,
+      1014,
+      590
+    ],
+    "width": 147,
+    "height": 158,
+    "alpha_bbox": [
+      11,
+      7,
+      135,
+      145
+    ],
+    "has_alpha": true,
+    "sha256": "0de75c34515eb766d112f1c1af8477b49616b07fbadb192808ffbd399548fb52",
+    "path": "sprites/cozy-home.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "book",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1017,
+      464,
+      1154,
+      579
+    ],
+    "width": 137,
+    "height": 115,
+    "alpha_bbox": [
+      7,
+      11,
+      129,
+      105
+    ],
+    "has_alpha": true,
+    "sha256": "a5e779fb79f1d2e1348633bf4e20a09ea007218fd2a9ef07a6c2ed4760bd21cf",
+    "path": "sprites/cozy-book.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "star",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1155,
+      456,
+      1274,
+      576
+    ],
+    "width": 119,
+    "height": 120,
+    "alpha_bbox": [
+      7,
+      5,
+      110,
+      107
+    ],
+    "has_alpha": true,
+    "sha256": "46df389b263f7e75b082693592e02b82a09bb1dc18f70a957ab8915de6da62c6",
+    "path": "sprites/cozy-star.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "arrow",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1277,
+      472,
+      1393,
+      571
+    ],
+    "width": 116,
+    "height": 99,
+    "alpha_bbox": [
+      2,
+      1,
+      107,
+      89
+    ],
+    "has_alpha": true,
+    "sha256": "f5c1aa1cc15d1541d2e749e78af8f019485509a6cd2131f86dfb4099c6fe4765",
+    "path": "sprites/cozy-arrow.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "sound",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1394,
+      471,
+      1515,
+      570
+    ],
+    "width": 121,
+    "height": 99,
+    "alpha_bbox": [
+      4,
+      1,
+      110,
+      90
+    ],
+    "has_alpha": true,
+    "sha256": "0e171e5ad3a4e1816932c1cf9dae75380a6a28eb166adbf576a2ea6b7e7131ad",
+    "path": "sprites/cozy-sound.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "progress",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      677,
+      647,
+      1162,
+      718
+    ],
+    "width": 485,
+    "height": 71,
+    "alpha_bbox": [
+      5,
+      10,
+      480,
+      65
+    ],
+    "has_alpha": true,
+    "sha256": "775ad92300b0b0189b4ea2bd517aa3c901545e6184f6198ed876f7b169b354e5",
+    "path": "sprites/cozy-progress.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "progress-art",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      677,
+      727,
+      1162,
+      802
+    ],
+    "width": 485,
+    "height": 75,
+    "alpha_bbox": [
+      5,
+      7,
+      480,
+      62
+    ],
+    "has_alpha": true,
+    "sha256": "9672d35e8181c32ac8cd5fdf55de2fc28359d176ad95ec934866980841eb2053",
+    "path": "sprites/cozy-progress-art.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "quest",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1185,
+      634,
+      1500,
+      795
+    ],
+    "width": 315,
+    "height": 161,
+    "alpha_bbox": [
+      10,
+      7,
+      302,
+      152
+    ],
+    "has_alpha": true,
+    "sha256": "be22695021896e2d87ed5d0bde9062099715957ad717c6789fb751d448fe8a08",
+    "path": "sprites/cozy-quest.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "heart",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      520,
+      843,
+      641,
+      968
+    ],
+    "width": 121,
+    "height": 125,
+    "alpha_bbox": [
+      7,
+      11,
+      121,
+      113
+    ],
+    "has_alpha": true,
+    "sha256": "6156c0e1716f1dc23a331ebf8b87da1157b7c69f2ecaa92e2a1fcf2bacfb88d0",
+    "path": "sprites/cozy-heart.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "letter",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      982,
+      815,
+      1179,
+      985
+    ],
+    "width": 197,
+    "height": 170,
+    "alpha_bbox": [
+      7,
+      3,
+      194,
+      170
+    ],
+    "has_alpha": true,
+    "sha256": "3bd4f754f91117404aa6e4da325f813eab415bc15c813272452ac7ae04674436",
+    "path": "sprites/cozy-letter.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "lantern",
+    "source": "cozy-ui-kit.png",
+    "rect": [
+      1210,
+      805,
+      1404,
+      985
+    ],
+    "width": 194,
+    "height": 180,
+    "alpha_bbox": [
+      8,
+      12,
+      194,
+      180
+    ],
+    "has_alpha": true,
+    "sha256": "8d24e89806f1128a57464a9dde159f43021a48074bdc61cba7c25abc8774091c",
+    "path": "sprites/cozy-lantern.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "primary",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      13,
+      12,
+      385,
+      148
+    ],
+    "width": 372,
+    "height": 136,
+    "alpha_bbox": [
+      4,
+      10,
+      368,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "39642389625822cf43ecf3075021dab8009ee5d5bdc6ff3cf7c604ac7db816fd",
+    "path": "sprites/scifi-primary.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "hover",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      391,
+      12,
+      758,
+      148
+    ],
+    "width": 367,
+    "height": 136,
+    "alpha_bbox": [
+      2,
+      10,
+      363,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "56699bd75fb13faf2707c53f447f4cfa89b23741f7d8b67143d2722d40c602fe",
+    "path": "sprites/scifi-hover.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "pressed",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      764,
+      12,
+      1132,
+      148
+    ],
+    "width": 368,
+    "height": 136,
+    "alpha_bbox": [
+      2,
+      10,
+      362,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "58c6dc02e410b7038d1aebd11ef6e3a4f84701ee04a1ff73f6dff360d4c7b18b",
+    "path": "sprites/scifi-pressed.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "secondary",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      13,
+      154,
+      375,
+      258
+    ],
+    "width": 362,
+    "height": 104,
+    "alpha_bbox": [
+      17,
+      9,
+      354,
+      91
+    ],
+    "has_alpha": true,
+    "sha256": "fa5ff1aa3c4bebc1e987e87213b6bdc07c1666e381ba4467af03836e87cf551c",
+    "path": "sprites/scifi-secondary.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "secondary-hover",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      398,
+      154,
+      754,
+      258
+    ],
+    "width": 356,
+    "height": 104,
+    "alpha_bbox": [
+      8,
+      9,
+      341,
+      91
+    ],
+    "has_alpha": true,
+    "sha256": "ac95ed580fa5ef76d6a51ecf923fa1977e7bb52375976736555d2ebc5371d190",
+    "path": "sprites/scifi-secondary-hover.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "disabled",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      765,
+      154,
+      1120,
+      258
+    ],
+    "width": 355,
+    "height": 104,
+    "alpha_bbox": [
+      14,
+      9,
+      346,
+      91
+    ],
+    "has_alpha": true,
+    "sha256": "9f318157e337f08f0ed411534a535b313f11fca1303a203eef494d44b2d2fe98",
+    "path": "sprites/scifi-disabled.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "panel",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      10,
+      266,
+      514,
+      591
+    ],
+    "width": 504,
+    "height": 325,
+    "alpha_bbox": [
+      6,
+      7,
+      499,
+      318
+    ],
+    "has_alpha": true,
+    "sha256": "a86bb1b73f7b7132abb1a41de67162d80d7bdcdc46b523f01a7491ac87c902d1",
+    "path": "sprites/scifi-panel.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "radar",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      519,
+      272,
+      813,
+      591
+    ],
+    "width": 294,
+    "height": 319,
+    "alpha_bbox": [
+      6,
+      9,
+      290,
+      296
+    ],
+    "has_alpha": true,
+    "sha256": "9d8e66f36cf93321fb582ea65eaa2f585e3583bb40bb80ad4dd2467509ba6f9f",
+    "path": "sprites/scifi-radar.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "progress",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      825,
+      268,
+      1368,
+      355
+    ],
+    "width": 543,
+    "height": 87,
+    "alpha_bbox": [
+      5,
+      6,
+      537,
+      81
+    ],
+    "has_alpha": true,
+    "sha256": "9547d36fbaa615c8699c39790957ea2add22fe2360622df97f3d95ec8234ecd8",
+    "path": "sprites/scifi-progress.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "fill",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      846,
+      357,
+      1301,
+      407
+    ],
+    "width": 455,
+    "height": 50,
+    "alpha_bbox": [
+      10,
+      10,
+      445,
+      38
+    ],
+    "has_alpha": true,
+    "sha256": "e1b1068d2a4b28368c0748a5ad185eca14030c5717182d12e2c7f344423696a3",
+    "path": "sprites/scifi-fill.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "quest",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      826,
+      410,
+      1259,
+      603
+    ],
+    "width": 433,
+    "height": 193,
+    "alpha_bbox": [
+      3,
+      6,
+      427,
+      186
+    ],
+    "has_alpha": true,
+    "sha256": "f1611b4da5e5b0af53716fd1fac27a75952b4cd04068e4938d42ef383768ca33",
+    "path": "sprites/scifi-quest.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "warning",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      1268,
+      435,
+      1527,
+      599
+    ],
+    "width": 259,
+    "height": 164,
+    "alpha_bbox": [
+      6,
+      4,
+      254,
+      159
+    ],
+    "has_alpha": true,
+    "sha256": "74baa2f33f489a05dd2c007f898a6b4fd6c2da27d07ff53dd9b3f76e0c5c1329",
+    "path": "sprites/scifi-warning.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "radio",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      65,
+      604,
+      222,
+      754
+    ],
+    "width": 157,
+    "height": 150,
+    "alpha_bbox": [
+      5,
+      8,
+      153,
+      147
+    ],
+    "has_alpha": true,
+    "sha256": "33fe4591041a69870c690adce770c9a5caafe988a108b43e9be5ccc7e5fb37de",
+    "path": "sprites/scifi-radio.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "nav",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      246,
+      604,
+      407,
+      754
+    ],
+    "width": 161,
+    "height": 150,
+    "alpha_bbox": [
+      9,
+      9,
+      155,
+      147
+    ],
+    "has_alpha": true,
+    "sha256": "936886172cacfcef6e9bd628ada70f82f977b1c5c894f5e8a4eea7b458f04d84",
+    "path": "sprites/scifi-nav.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "beacon",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      432,
+      605,
+      585,
+      754
+    ],
+    "width": 153,
+    "height": 149,
+    "alpha_bbox": [
+      3,
+      8,
+      148,
+      146
+    ],
+    "has_alpha": true,
+    "sha256": "eb1bc141acfab3935c675c4236de86c5927686ceda5b9f008d8c86d26729fec0",
+    "path": "sprites/scifi-beacon.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "oxygen",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      606,
+      604,
+      763,
+      754
+    ],
+    "width": 157,
+    "height": 150,
+    "alpha_bbox": [
+      9,
+      8,
+      151,
+      147
+    ],
+    "has_alpha": true,
+    "sha256": "02c5b39ff4b7a1e62f791e172c79aa5d6eb22d39c80ae59833324452ee9926b4",
+    "path": "sprites/scifi-oxygen.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "wrench",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      786,
+      605,
+      941,
+      754
+    ],
+    "width": 155,
+    "height": 149,
+    "alpha_bbox": [
+      6,
+      7,
+      145,
+      146
+    ],
+    "has_alpha": true,
+    "sha256": "3c31c040b57f4b830cb90c0ed13fb196522badf57e30dc5cc6ae39ee1231a472",
+    "path": "sprites/scifi-wrench.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "inventory",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      963,
+      605,
+      1118,
+      754
+    ],
+    "width": 155,
+    "height": 149,
+    "alpha_bbox": [
+      5,
+      6,
+      149,
+      145
+    ],
+    "has_alpha": true,
+    "sha256": "97c65f7433e6d0fea99fa44cd93797d2f50f19aca603de5277ea5838addbec5b",
+    "path": "sprites/scifi-inventory.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "pause",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      1142,
+      607,
+      1291,
+      754
+    ],
+    "width": 149,
+    "height": 147,
+    "alpha_bbox": [
+      4,
+      5,
+      148,
+      144
+    ],
+    "has_alpha": true,
+    "sha256": "5456575178c494fb3bfe22a63b00b68865bc187d4e78e336d8349750c20776c7",
+    "path": "sprites/scifi-pause.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "back",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      1320,
+      607,
+      1470,
+      754
+    ],
+    "width": 150,
+    "height": 147,
+    "alpha_bbox": [
+      7,
+      5,
+      150,
+      144
+    ],
+    "has_alpha": true,
+    "sha256": "ecf5f5bfcc3ae38f0982e8f35ad31baef2004c8669065791a4b8a51131bb6fbe",
+    "path": "sprites/scifi-back.png"
+  },
+  {
+    "theme": "scifi",
+    "name": "loading",
+    "source": "sci-fi-ui-kit.png",
+    "rect": [
+      907,
+      759,
+      1174,
+      1016
+    ],
+    "width": 267,
+    "height": 257,
+    "alpha_bbox": [
+      111,
+      7,
+      267,
+      248
+    ],
+    "has_alpha": true,
+    "sha256": "6b3f20eae3325a27cf1e923adede65c60911fc6b20d704a3d3fd150b3de1c0bb",
+    "path": "sprites/scifi-loading.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "primary",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      9,
+      24,
+      316,
+      166
+    ],
+    "width": 307,
+    "height": 142,
+    "alpha_bbox": [
+      8,
+      5,
+      301,
+      136
+    ],
+    "has_alpha": true,
+    "sha256": "bf210a4f90b7b47a3c0c8104080eb3576cda319edc0877fb4e23cc8a2e993e89",
+    "path": "sprites/pixel-primary.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "hover",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      317,
+      24,
+      614,
+      166
+    ],
+    "width": 297,
+    "height": 142,
+    "alpha_bbox": [
+      1,
+      6,
+      293,
+      135
+    ],
+    "has_alpha": true,
+    "sha256": "e3d9cbcd7621897c64db6992dfb692557a991afc176b3c8f76904a27bddddd79",
+    "path": "sprites/pixel-hover.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "pressed",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      616,
+      24,
+      917,
+      166
+    ],
+    "width": 301,
+    "height": 142,
+    "alpha_bbox": [
+      5,
+      7,
+      295,
+      134
+    ],
+    "has_alpha": true,
+    "sha256": "4102c95e2375a3d0a4ddb18fc9804cce540c86e0d2701c39fe0d5e71b1348adf",
+    "path": "sprites/pixel-pressed.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "secondary",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      925,
+      48,
+      1130,
+      159
+    ],
+    "width": 205,
+    "height": 111,
+    "alpha_bbox": [
+      6,
+      7,
+      197,
+      105
+    ],
+    "has_alpha": true,
+    "sha256": "6e42a21d0b239ceb29aae332c41b20efc9fa985668024fe850823a83ac90fa06",
+    "path": "sprites/pixel-secondary.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "secondary-hover",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1130,
+      48,
+      1328,
+      159
+    ],
+    "width": 198,
+    "height": 111,
+    "alpha_bbox": [
+      2,
+      7,
+      193,
+      105
+    ],
+    "has_alpha": true,
+    "sha256": "8ffa23f00e56ca20fbc1dbfcfd5a2eb71441e3ce0b931ef44822609fc4399a14",
+    "path": "sprites/pixel-secondary-hover.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "disabled",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1330,
+      48,
+      1531,
+      159
+    ],
+    "width": 201,
+    "height": 111,
+    "alpha_bbox": [
+      0,
+      7,
+      188,
+      104
+    ],
+    "has_alpha": true,
+    "sha256": "0ba85370b953c519a72ad328b312dc2b6c6371139dac00c2fb2da4a660d03df8",
+    "path": "sprites/pixel-disabled.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "slot",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      11,
+      196,
+      153,
+      346
+    ],
+    "width": 142,
+    "height": 150,
+    "alpha_bbox": [
+      6,
+      4,
+      141,
+      143
+    ],
+    "has_alpha": true,
+    "sha256": "e193f6ba2b0d70572d535697af7a0e067a608a2f3acdab0fb28e4c4782f4bd88",
+    "path": "sprites/pixel-slot.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "slot-selected",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      154,
+      196,
+      293,
+      346
+    ],
+    "width": 139,
+    "height": 150,
+    "alpha_bbox": [
+      1,
+      4,
+      134,
+      144
+    ],
+    "has_alpha": true,
+    "sha256": "6efbfb323c2d73a9ec72adb34951ddbebd13aae69900ca301ccf3517679e394c",
+    "path": "sprites/pixel-slot-selected.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "slot-disabled",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      294,
+      196,
+      431,
+      346
+    ],
+    "width": 137,
+    "height": 150,
+    "alpha_bbox": [
+      2,
+      4,
+      132,
+      143
+    ],
+    "has_alpha": true,
+    "sha256": "d8041d431a6aa0f37da4b273041eac0636fc6531632a1d43b0f3accacd482839",
+    "path": "sprites/pixel-slot-disabled.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "acorn",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      440,
+      205,
+      575,
+      340
+    ],
+    "width": 135,
+    "height": 135,
+    "alpha_bbox": [
+      6,
+      4,
+      131,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "eaa06634dac2de36ee41daae9b3b3e06b7beeef760265bcf15c2372853eea057",
+    "path": "sprites/pixel-acorn.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "sprout",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      577,
+      205,
+      710,
+      340
+    ],
+    "width": 133,
+    "height": 135,
+    "alpha_bbox": [
+      4,
+      4,
+      128,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "6ab6f32585d645b416b71117cc22c5971e3e0a722803152ff66046f473b6005c",
+    "path": "sprites/pixel-sprout.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "potion",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      711,
+      205,
+      844,
+      340
+    ],
+    "width": 133,
+    "height": 135,
+    "alpha_bbox": [
+      6,
+      4,
+      128,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "58be595b88b2dcfd81957d32e4905de9ec09bfe95a9bca15fdad5675b93bfca3",
+    "path": "sprites/pixel-potion.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "mushroom",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      844,
+      205,
+      980,
+      340
+    ],
+    "width": 136,
+    "height": 135,
+    "alpha_bbox": [
+      6,
+      4,
+      129,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "0c44eaa32a3e9239c3b97462cac7ca2a803dd184134af36977c7959604a41553",
+    "path": "sprites/pixel-mushroom.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "key",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      981,
+      205,
+      1115,
+      340
+    ],
+    "width": 134,
+    "height": 135,
+    "alpha_bbox": [
+      4,
+      3,
+      127,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "e8ae2f91551bf815192424c902b98ab60b936cd1dcedc32edc5cf00f28a5625b",
+    "path": "sprites/pixel-key.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "thread",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1115,
+      205,
+      1252,
+      340
+    ],
+    "width": 137,
+    "height": 135,
+    "alpha_bbox": [
+      5,
+      4,
+      131,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "c7a1325955659feb7eeed58e5682c29bf85b2f8e1f8636e5f1eeb7111f6ec480",
+    "path": "sprites/pixel-thread.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "crystal",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1253,
+      205,
+      1384,
+      340
+    ],
+    "width": 131,
+    "height": 135,
+    "alpha_bbox": [
+      3,
+      4,
+      126,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "52690052a31269d461e01ac215070dc1eb64f1a881f947f41da24a47b0eb5445",
+    "path": "sprites/pixel-crystal.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "watering-can",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1385,
+      205,
+      1526,
+      340
+    ],
+    "width": 141,
+    "height": 135,
+    "alpha_bbox": [
+      6,
+      4,
+      134,
+      129
+    ],
+    "has_alpha": true,
+    "sha256": "77cfcba42a125763e4573a5144eb19f399aad216212ddc558837be596854ff22",
+    "path": "sprites/pixel-watering-can.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "panel",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      10,
+      366,
+      721,
+      631
+    ],
+    "width": 711,
+    "height": 265,
+    "alpha_bbox": [
+      4,
+      5,
+      708,
+      257
+    ],
+    "has_alpha": true,
+    "sha256": "103b4f078202ba271f15ba6d7af26bd2f422cb4f34e2cc0b8e65151416e70615",
+    "path": "sprites/pixel-panel.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "quest",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      742,
+      373,
+      1003,
+      630
+    ],
+    "width": 261,
+    "height": 257,
+    "alpha_bbox": [
+      0,
+      2,
+      253,
+      245
+    ],
+    "has_alpha": true,
+    "sha256": "e9c644e93310f6010e03c3b3b95633e873172e1b60d9346ad992fbfdaaae100e",
+    "path": "sprites/pixel-quest.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "victory",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      1022,
+      363,
+      1516,
+      635
+    ],
+    "width": 494,
+    "height": 272,
+    "alpha_bbox": [
+      7,
+      8,
+      486,
+      265
+    ],
+    "has_alpha": true,
+    "sha256": "7b44aa1efba96c894ff3fbc2651b3789d38875a1a7d33fd1d11da2651b7cc8e4",
+    "path": "sprites/pixel-victory.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "progress",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      80,
+      640,
+      726,
+      733
+    ],
+    "width": 646,
+    "height": 93,
+    "alpha_bbox": [
+      6,
+      11,
+      639,
+      87
+    ],
+    "has_alpha": true,
+    "sha256": "cf1010428aef75827630b8935e50036dff1536e03d385e802a50edce7f5186ab",
+    "path": "sprites/pixel-progress.png"
+  },
+  {
+    "theme": "pixel",
+    "name": "progress-art",
+    "source": "pixel-ui-kit.png",
+    "rect": [
+      805,
+      640,
+      1459,
+      733
+    ],
+    "width": 654,
+    "height": 93,
+    "alpha_bbox": [
+      8,
+      10,
+      643,
+      87
+    ],
+    "has_alpha": true,
+    "sha256": "765469c338ee23b1bcac4db4113bb4bf289f54d8cf4754406bee16443a93b6d1",
+    "path": "sprites/pixel-progress-art.png"
+  },
+  {
+    "theme": "cozy",
+    "name": "story-1",
+    "source": "lantern-courier-storyboard.png",
+    "rect": [
+      4,
+      4,
+      832,
+      467
+    ],
+    "path": "sprites/story-1.jpg",
+    "width": 828,
+    "height": 463,
+    "sha256": "a544c43e585ae2ce16c06e5bb2de1d28e1d6ef53ccd3447664cc2cead2b50f81"
+  },
+  {
+    "theme": "cozy",
+    "name": "story-2",
+    "source": "lantern-courier-storyboard.png",
+    "rect": [
+      840,
+      4,
+      1668,
+      467
+    ],
+    "path": "sprites/story-2.jpg",
+    "width": 828,
+    "height": 463,
+    "sha256": "354013fe74582a50869f8774d014a3b28f2e559676c9d6f7ff4f0e11654decb3"
+  },
+  {
+    "theme": "cozy",
+    "name": "story-3",
+    "source": "lantern-courier-storyboard.png",
+    "rect": [
+      4,
+      475,
+      832,
+      937
+    ],
+    "path": "sprites/story-3.jpg",
+    "width": 828,
+    "height": 462,
+    "sha256": "d41810b4223d74c23fb1de8506ff3deefed3bcbf9f3e30adfa87c9fb1b061175"
+  },
+  {
+    "theme": "cozy",
+    "name": "story-4",
+    "source": "lantern-courier-storyboard.png",
+    "rect": [
+      840,
+      475,
+      1668,
+      937
+    ],
+    "path": "sprites/story-4.jpg",
+    "width": 828,
+    "height": 462,
+    "sha256": "40c43476309019b084baddb686c1589b8c987e3e2739750ba45eb9a00a85e134"
+  },
+  {
+    "theme": "dark",
+    "name": "primary",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      8,
+      10,
+      766,
+      265
+    ],
+    "path": "sprites/dark-primary.png",
+    "width": 758,
+    "height": 255,
+    "alpha_bbox": [
+      7,
+      13,
+      754,
+      246
+    ],
+    "has_alpha": true,
+    "sha256": "86492b3c3300e5cf77c0a5089b2a82945d265c2b9e13f0a7a82ccc332f5cfac2"
+  },
+  {
+    "theme": "dark",
+    "name": "hover",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      774,
+      10,
+      1532,
+      265
+    ],
+    "path": "sprites/dark-hover.png",
+    "width": 758,
+    "height": 255,
+    "alpha_bbox": [
+      7,
+      13,
+      751,
+      246
+    ],
+    "has_alpha": true,
+    "sha256": "ac7fcd5e1c5daba6f2b7eb8c10ec44331687010ca0bd2db99345c2c6915f5f43"
+  },
+  {
+    "theme": "dark",
+    "name": "pressed",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      8,
+      272,
+      766,
+      530
+    ],
+    "path": "sprites/dark-pressed.png",
+    "width": 758,
+    "height": 258,
+    "alpha_bbox": [
+      8,
+      15,
+      754,
+      249
+    ],
+    "has_alpha": true,
+    "sha256": "d29863b36bde98221f0b273ce86298b7bae693d4a0b11e0d9fd6aa2220c7915f"
+  },
+  {
+    "theme": "dark",
+    "name": "disabled",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      774,
+      272,
+      1532,
+      530
+    ],
+    "path": "sprites/dark-disabled.png",
+    "width": 758,
+    "height": 258,
+    "alpha_bbox": [
+      8,
+      16,
+      751,
+      248
+    ],
+    "has_alpha": true,
+    "sha256": "c785227e2017eef3cc300deb855e849896b05f7c3afdd3438e8be2e85be85959"
+  },
+  {
+    "theme": "dark",
+    "name": "panel",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      8,
+      532,
+      766,
+      1020
+    ],
+    "path": "sprites/dark-panel.png",
+    "width": 758,
+    "height": 488,
+    "alpha_bbox": [
+      11,
+      7,
+      747,
+      475
+    ],
+    "has_alpha": true,
+    "sha256": "edc88128576d6274abcaf1ec2960e19114125f9be055dc9d6f15dabb892f4e81"
+  },
+  {
+    "theme": "dark",
+    "name": "quest",
+    "source": "dark-fantasy-ui-kit.png",
+    "rect": [
+      774,
+      570,
+      1532,
+      1000
+    ],
+    "path": "sprites/dark-quest.png",
+    "width": 758,
+    "height": 430,
+    "alpha_bbox": [
+      19,
+      16,
+      740,
+      414
+    ],
+    "has_alpha": true,
+    "sha256": "3a06d3b8de90e8b154bc1b71d8f8b7bd78fd5b9aa2f9f0c800cfd51a51b1d594"
+  },
+  {
+    "theme": "pastel",
+    "name": "primary",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      16,
+      35,
+      765,
+      302
+    ],
+    "path": "sprites/pastel-primary.png",
+    "width": 749,
+    "height": 267,
+    "alpha_bbox": [
+      14,
+      13,
+      742,
+      253
+    ],
+    "has_alpha": true,
+    "sha256": "662464cd76b7a6c7313e4b252f6f82f4ad2915d7712313d03bf625156f699577"
+  },
+  {
+    "theme": "pastel",
+    "name": "hover",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      770,
+      35,
+      1522,
+      302
+    ],
+    "path": "sprites/pastel-hover.png",
+    "width": 752,
+    "height": 267,
+    "alpha_bbox": [
+      6,
+      15,
+      735,
+      253
+    ],
+    "has_alpha": true,
+    "sha256": "8af02d7be81dcd294dd25249a757915bc646c5f86bbcfbc73b47e90629d78eb0"
+  },
+  {
+    "theme": "pastel",
+    "name": "pressed",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      16,
+      310,
+      765,
+      552
+    ],
+    "path": "sprites/pastel-pressed.png",
+    "width": 749,
+    "height": 242,
+    "alpha_bbox": [
+      16,
+      11,
+      737,
+      232
+    ],
+    "has_alpha": true,
+    "sha256": "2d13c9c8b65c0cbaa36260a8c5995051e9462c44b38d63949886fb36c013e3b9"
+  },
+  {
+    "theme": "pastel",
+    "name": "disabled",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      770,
+      310,
+      1522,
+      552
+    ],
+    "path": "sprites/pastel-disabled.png",
+    "width": 752,
+    "height": 242,
+    "alpha_bbox": [
+      7,
+      12,
+      736,
+      232
+    ],
+    "has_alpha": true,
+    "sha256": "695da73546192bb2585596137c73f6d35e9f0d93e0ef118fa7699d6b20f509f5"
+  },
+  {
+    "theme": "pastel",
+    "name": "panel",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      8,
+      555,
+      743,
+      991
+    ],
+    "path": "sprites/pastel-panel.png",
+    "width": 735,
+    "height": 436,
+    "alpha_bbox": [
+      11,
+      12,
+      714,
+      420
+    ],
+    "has_alpha": true,
+    "sha256": "c9b323e6eb7b2e299e7894d7a1959f2df9dc8d8f2b46c056f723ff44edae07e3"
+  },
+  {
+    "theme": "pastel",
+    "name": "quest",
+    "source": "pastel-arcade-ui-kit.png",
+    "rect": [
+      748,
+      550,
+      1530,
+      991
+    ],
+    "path": "sprites/pastel-quest.png",
+    "width": 782,
+    "height": 441,
+    "alpha_bbox": [
+      5,
+      12,
+      770,
+      427
+    ],
+    "has_alpha": true,
+    "sha256": "5b0d106b2110ec63c9ef0f070afb87d7d16a3ddb7e3624588c0bb40c223aae2d"
+  },
+  {
+    "theme": "minimal",
+    "name": "primary",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      14,
+      75,
+      766,
+      268
+    ],
+    "path": "sprites/minimal-primary.png",
+    "width": 752,
+    "height": 193,
+    "alpha_bbox": [
+      10,
+      13,
+      741,
+      177
+    ],
+    "has_alpha": true,
+    "sha256": "9ec8fb80dbcc2b98e744623ef11567b705d9721d111c30369db3494c0b5a1d2b"
+  },
+  {
+    "theme": "minimal",
+    "name": "hover",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      771,
+      75,
+      1526,
+      268
+    ],
+    "path": "sprites/minimal-hover.png",
+    "width": 755,
+    "height": 193,
+    "alpha_bbox": [
+      8,
+      11,
+      743,
+      178
+    ],
+    "has_alpha": true,
+    "sha256": "23ca22c853947ef9e659fda62dba3f4bd00fd0e8f59b701b0556c7990100b49a"
+  },
+  {
+    "theme": "minimal",
+    "name": "pressed",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      14,
+      305,
+      766,
+      497
+    ],
+    "path": "sprites/minimal-pressed.png",
+    "width": 752,
+    "height": 192,
+    "alpha_bbox": [
+      9,
+      15,
+      743,
+      180
+    ],
+    "has_alpha": true,
+    "sha256": "3e5dadb58efef9163bb8f7a87fbceea95e722f37d0dcc1e70b2cf75ef59b73cc"
+  },
+  {
+    "theme": "minimal",
+    "name": "disabled",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      771,
+      305,
+      1526,
+      497
+    ],
+    "path": "sprites/minimal-disabled.png",
+    "width": 755,
+    "height": 192,
+    "alpha_bbox": [
+      10,
+      15,
+      743,
+      179
+    ],
+    "has_alpha": true,
+    "sha256": "a52cc49a44d22539ef4fc37f379c6c721224174251cf9f1a2ae0001bdd0fdbd3"
+  },
+  {
+    "theme": "minimal",
+    "name": "panel",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      14,
+      560,
+      766,
+      943
+    ],
+    "path": "sprites/minimal-panel.png",
+    "width": 752,
+    "height": 383,
+    "alpha_bbox": [
+      11,
+      11,
+      735,
+      365
+    ],
+    "has_alpha": true,
+    "sha256": "ce9e8e7357bc9c4a294a41bb47bf0dbefeba65f841120fe9734a06752f1deb6a"
+  },
+  {
+    "theme": "minimal",
+    "name": "quest",
+    "source": "minimal-competitive-ui-kit.png",
+    "rect": [
+      771,
+      535,
+      1526,
+      944
+    ],
+    "path": "sprites/minimal-quest.png",
+    "width": 755,
+    "height": 409,
+    "alpha_bbox": [
+      7,
+      12,
+      743,
+      395
+    ],
+    "has_alpha": true,
+    "sha256": "fafa1a43a9e62699954ab9a259291c89e2d4104b834ec6547c65ea5820614a9a"
+  }
+]
