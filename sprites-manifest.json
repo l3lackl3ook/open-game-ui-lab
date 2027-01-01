@@ -26,21 +26,21 @@
     "name": "hover",
     "source": "cozy-ui-kit.png",
     "rect": [
-      277,
+      272,
       24,
-      520,
+      521,
       193
     ],
-    "width": 243,
+    "width": 249,
     "height": 169,
     "alpha_bbox": [
-      0,
+      3,
       14,
-      242,
+      247,
       156
     ],
     "has_alpha": true,
-    "sha256": "4803913d6e69cf851a2c7a21fe217be87167096a0417aad52f76b29f549e364f",
+    "sha256": "5b92da66aeb2392832dac04a91aeda0edd1e4e6d595d9b40a82aafa5e4fb550f",
     "path": "sprites/cozy-hover.png"
   },
   {
@@ -70,21 +70,21 @@
     "name": "secondary",
     "source": "cozy-ui-kit.png",
     "rect": [
-      770,
+      765,
       24,
-      1019,
+      1015,
       193
     ],
-    "width": 249,
+    "width": 250,
     "height": 169,
     "alpha_bbox": [
-      0,
+      4,
       14,
-      242,
+      247,
       155
     ],
     "has_alpha": true,
-    "sha256": "7ad40f0d0d18c5ec17d6d134ff72bbfc753b29e99adc9ef564a5ebcb275182c6",
+    "sha256": "c80fc3309c510ec593850cc91c024cb0d48f8e50b513b290aa07f84aa59bfc8d",
     "path": "sprites/cozy-secondary.png"
   },
   {
@@ -92,21 +92,21 @@
     "name": "secondary-hover",
     "source": "cozy-ui-kit.png",
     "rect": [
-      1020,
+      1015,
       24,
-      1267,
+      1266,
       193
     ],
-    "width": 247,
+    "width": 251,
     "height": 169,
     "alpha_bbox": [
-      0,
+      4,
       14,
-      244,
+      249,
       156
     ],
     "has_alpha": true,
-    "sha256": "1c053539889a57ab6a9dd1565cb6cc782982649f5cbebd0f3a2049ba4337fbf0",
+    "sha256": "228e5a04a2f8f703566fa1cbfd6d2f21af4f00eb93de76929fbf3522926e39a8",
     "path": "sprites/cozy-secondary-hover.png"
   },
   {
@@ -114,21 +114,21 @@
     "name": "disabled",
     "source": "cozy-ui-kit.png",
     "rect": [
-      1270,
+      1266,
       24,
       1525,
       193
     ],
-    "width": 255,
+    "width": 259,
     "height": 169,
     "alpha_bbox": [
-      0,
+      3,
       14,
-      241,
+      245,
       156
     ],
     "has_alpha": true,
-    "sha256": "5362d57a009cacd740eb3b6a0975c26a138f0786fac9182aaa5650c8007edabd",
+    "sha256": "5e460024a396ed17c3d88f6a55539480648bdda38bf33c6eb3135bbf98d27184",
     "path": "sprites/cozy-disabled.png"
   },
   {
@@ -202,21 +202,21 @@
     "name": "settings",
     "source": "cozy-ui-kit.png",
     "rect": [
-      1188,
+      1180,
       216,
       1354,
       435
     ],
-    "width": 166,
+    "width": 174,
     "height": 219,
     "alpha_bbox": [
-      0,
+      8,
       11,
-      154,
+      162,
       211
     ],
     "has_alpha": true,
-    "sha256": "3cad8d144017b08e9658f05659657bfdb83acd0ca1a97976e037dcce81d31866",
+    "sha256": "dd38207c2d63671e7825f94ac92c22d310715b9c53af9a1cb2390b6dcb8ed16f",
     "path": "sprites/cozy-settings.png"
   },
   {
@@ -402,19 +402,19 @@
     "rect": [
       520,
       843,
-      641,
+      650,
       968
     ],
-    "width": 121,
+    "width": 130,
     "height": 125,
     "alpha_bbox": [
       7,
       11,
-      121,
+      123,
       113
     ],
     "has_alpha": true,
-    "sha256": "6156c0e1716f1dc23a331ebf8b87da1157b7c69f2ecaa92e2a1fcf2bacfb88d0",
+    "sha256": "2d6a34ed5ed207ddf06bcc7e37c8b21c6df02ba3299c10c709d417c8cc469cb0",
     "path": "sprites/cozy-heart.png"
   },
   {
@@ -423,20 +423,20 @@
     "source": "cozy-ui-kit.png",
     "rect": [
       982,
-      815,
-      1179,
-      985
+      811,
+      1183,
+      997
     ],
-    "width": 197,
-    "height": 170,
+    "width": 201,
+    "height": 186,
     "alpha_bbox": [
       7,
-      3,
+      7,
       194,
-      170
+      179
     ],
     "has_alpha": true,
-    "sha256": "3bd4f754f91117404aa6e4da325f813eab415bc15c813272452ac7ae04674436",
+    "sha256": "1c11d19ac59d75e09e4a79273f9176190b48ccd57c8f267c892225d27cac9bac",
     "path": "sprites/cozy-letter.png"
   },
   {
@@ -446,19 +446,19 @@
     "rect": [
       1210,
       805,
-      1404,
-      985
+      1415,
+      1003
     ],
-    "width": 194,
-    "height": 180,
+    "width": 205,
+    "height": 198,
     "alpha_bbox": [
       8,
       12,
-      194,
-      180
+      197,
+      186
     ],
     "has_alpha": true,
-    "sha256": "8d24e89806f1128a57464a9dde159f43021a48074bdc61cba7c25abc8774091c",
+    "sha256": "4371116f720ac61a8f08ed368519b86c73366df176aeda1377393def839ab416",
     "path": "sprites/cozy-lantern.png"
   },
   {
@@ -886,19 +886,19 @@
     "rect": [
       1320,
       607,
-      1470,
+      1478,
       754
     ],
-    "width": 150,
+    "width": 158,
     "height": 147,
     "alpha_bbox": [
       7,
       5,
-      150,
+      151,
       144
     ],
     "has_alpha": true,
-    "sha256": "ecf5f5bfcc3ae38f0982e8f35ad31baef2004c8669065791a4b8a51131bb6fbe",
+    "sha256": "79afce52621c5f9f2382b0766261d5851d4e43e93178f1e39a32a20fd7be0026",
     "path": "sprites/scifi-back.png"
   },
   {
@@ -906,21 +906,21 @@
     "name": "loading",
     "source": "sci-fi-ui-kit.png",
     "rect": [
-      907,
-      759,
-      1174,
+      1009,
+      757,
+      1269,
       1016
     ],
-    "width": 267,
-    "height": 257,
+    "width": 260,
+    "height": 259,
     "alpha_bbox": [
-      111,
-      7,
-      267,
-      248
+      9,
+      9,
+      251,
+      250
     ],
     "has_alpha": true,
-    "sha256": "6b3f20eae3325a27cf1e923adede65c60911fc6b20d704a3d3fd150b3de1c0bb",
+    "sha256": "ab6a8132ff95afeec42c1bcdb18c6dcf9f0c82ec90a55fe0d432f9d5d4de6594",
     "path": "sprites/scifi-loading.png"
   },
   {
@@ -1038,21 +1038,21 @@
     "name": "disabled",
     "source": "pixel-ui-kit.png",
     "rect": [
-      1330,
+      1326,
       48,
       1531,
       159
     ],
-    "width": 201,
+    "width": 205,
     "height": 111,
     "alpha_bbox": [
-      0,
+      3,
       7,
-      188,
+      192,
       104
     ],
     "has_alpha": true,
-    "sha256": "0ba85370b953c519a72ad328b312dc2b6c6371139dac00c2fb2da4a660d03df8",
+    "sha256": "4f41b9219630b8498d60295e254d715538a778e1583017ae7e4fe1e3c6d16e79",
     "path": "sprites/pixel-disabled.png"
   },
   {
@@ -1324,21 +1324,21 @@
     "name": "quest",
     "source": "pixel-ui-kit.png",
     "rect": [
-      742,
-      373,
+      733,
+      367,
       1003,
       630
     ],
-    "width": 261,
-    "height": 257,
+    "width": 270,
+    "height": 263,
     "alpha_bbox": [
-      0,
-      2,
-      253,
-      245
+      8,
+      8,
+      262,
+      251
     ],
     "has_alpha": true,
-    "sha256": "e9c644e93310f6010e03c3b3b95633e873172e1b60d9346ad992fbfdaaae100e",
+    "sha256": "deb101e32d651d0d4da63090eb660ff0d333951f7a18fa191ce1da16fbae11d1",
     "path": "sprites/pixel-quest.png"
   },
   {
@@ -1862,5 +1862,71 @@
     ],
     "has_alpha": true,
     "sha256": "fafa1a43a9e62699954ab9a259291c89e2d4104b834ec6547c65ea5820614a9a"
+  },
+  {
+    "theme": "cozy",
+    "name": "wide",
+    "source": "wide-buttons.png",
+    "path": "sprites/cozy-wide.png",
+    "has_alpha": true,
+    "rect": [
+      0,
+      0,
+      1536,
+      369
+    ],
+    "width": 1536,
+    "height": 369,
+    "alpha_bbox": [
+      15,
+      13,
+      1522,
+      352
+    ],
+    "sha256": "b96360c284696c6668d87f4216c2ca855ad777046911facfd9db17ae8f8f5908"
+  },
+  {
+    "theme": "scifi",
+    "name": "wide",
+    "source": "wide-buttons.png",
+    "path": "sprites/scifi-wide.png",
+    "has_alpha": true,
+    "rect": [
+      0,
+      369,
+      1536,
+      683
+    ],
+    "width": 1536,
+    "height": 314,
+    "alpha_bbox": [
+      41,
+      22,
+      1496,
+      285
+    ],
+    "sha256": "f7d2c31dddb85fb6c46555344d8cc50d821c35d7464584573d7cffa39e3aba9a"
+  },
+  {
+    "theme": "pixel",
+    "name": "wide",
+    "source": "wide-buttons.png",
+    "path": "sprites/pixel-wide.png",
+    "has_alpha": true,
+    "rect": [
+      0,
+      683,
+      1536,
+      1024
+    ],
+    "width": 1536,
+    "height": 341,
+    "alpha_bbox": [
+      29,
+      29,
+      1507,
+      326
+    ],
+    "sha256": "d6d919b672f43a2dcc8484fe4038c4dc9bdde0542012b1ab1540bef9cdb6649f"
   }
 ]

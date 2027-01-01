@@ -1,6 +1,114 @@
 <!doctype html>
-<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open Game UI Lab · Interactive kit</title><link rel="stylesheet" href="style.css"></head>
-<body data-theme="cozy"><header><div><small>OPEN GAME UI LAB • PACK 01</small><h1>Game UI Playground</h1><p id="intro">เลือกโทนเกม แล้วลององค์ประกอบที่ใช้งานได้จริง</p></div><div class="toggles"><label for="theme">Theme</label><select id="theme"><option value="cozy">Cozy · Lantern Courier</option><option value="scifi">Sci-fi · Orbital Rescue</option><option value="pixel">Pixel · Moss Garden</option><option value="dark">Dark Fantasy · Night Gate</option><option value="pastel">Pastel Arcade · Candy Cloud</option><option value="minimal">Minimal Competitive · Sprint Lab</option></select><button id="lang" class="plain" aria-label="Toggle language">EN</button></div></header>
-<nav aria-label="Screen selection" id="pages"></nav><main><section class="game" id="game" aria-label="Interactive fictional game UI example"><div class="scene" id="scene"></div></section><aside><div class="explain"><h2 id="screen-title"></h2><p id="description"></p><p class="tag">Original ImageGen sprites • Live text • Not a gameplay recording</p><button class="plain" id="large" aria-pressed="false">Aa · Large text</button><label class="check"><input type="checkbox" id="motion"> Reduce motion</label><hr><h3>Thai font QA</h3><p lang="th" class="fixture">ตั้งค่าเสียง · น้ำขึ้นที่ท่าเรือ · จุดพักอยู่ใกล้สะพานด้านตะวันออก<br>๐๑๒๓๔๕๖๗๘๙ · 0123456789<br>ภารกิจ 3/10 · Save &amp; Exit</p><p class="tag">No bundled font in this pack. Browser uses installed fonts. Roblox needs a supported FontFace, not imported TTF.</p></div></aside></main>
-<section class="asset-section"><div class="section-title"><div><h2>Reusable art</h2><p>Individual PNG and JPG assets, extracted from original generated sheets.</p></div><a class="plain" href="sprites-manifest.json" download>Download manifest</a></div><div id="asset-list" class="asset-list"></div></section>
-<footer><a href="art/provenance.json">Original art &amp; prompts</a> · <a href="README.md">Readme &amp; limitations</a></footer><script src="app.js"></script></body></html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Open Game UI Lab · ตัวอย่างหน้าจอเกมและชุดภาพ</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a href="#demo" class="skip" data-en="Skip to game controls">ข้ามไปที่ตัวอย่างเกม</a>
+<header>
+  <div class="wrap row">
+    <h1 lang="en"><span class="cross" aria-hidden="true"></span>Open Game UI Lab</h1>
+    <nav aria-label="Resources" class="row">
+      <a href="#library" data-en="Assets">ชิ้นภาพ</a>
+      <a href="docs/cookbook.md" data-en="Cookbook">คู่มือพรอมป์</a>
+      <a href="RESEARCH.md" data-en="Research">งานวิจัย</a>
+      <button id="lang" lang="en">English</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>เปิด JavaScript เพื่อทดลองใช้ หรือดู <a href="README.md">README</a> · JavaScript is required for live previews.</noscript>
+  <div class="row filters">
+    <h2 data-en="Choose a style">เลือกสไตล์เกม</h2>
+    <div class="row">
+      <label><span data-en="Genre">แนวเกม</span>
+        <select id="genre"><option value="all" data-en="All genres">ทุกแนว</option></select>
+      </label>
+      <label><span data-en="Format">รูปแบบ</span>
+        <select id="platform">
+          <option value="all" data-en="All formats">ทั้งหมด</option>
+          <option value="desktop" data-en="Desktop · landscape">เดสก์ท็อป · แนวนอน</option>
+          <option value="mobile" data-en="Mobile · portrait">มือถือ · แนวตั้ง</option>
+        </select>
+      </label>
+      <button id="reset" hidden data-en="Clear filters">ล้างตัวกรอง</button>
+    </div>
+  </div>
+  <div id="themes" class="themes"></div>
+  <p id="empty" role="status" hidden data-en="No matching style. Try all formats or clear the filters.">ไม่พบรูปแบบที่ตรงกัน ลองเลือกทั้งหมดหรือล้างตัวกรอง</p>
+  <div id="result">
+    <div class="row tabs">
+      <nav id="screens" aria-label="Game screens"></nav>
+      <button id="scale" aria-pressed="false" lang="en">Aa × 2</button>
+    </div>
+    <div class="layout">
+      <section id="demo" tabindex="-1" aria-labelledby="screenTitle">
+        <h2 id="screenTitle" class="sr"></h2>
+        <div class="sr" id="updates" role="status" aria-atomic="true"></div>
+        <div id="scene"></div>
+      </section>
+      <aside aria-labelledby="title">
+        <div class="row"><span class="over" id="category"></span><span id="counter"></span></div>
+        <h2 id="title"></h2>
+        <p id="lead"></p>
+        <div id="swatches"></div>
+        <div class="row sub">
+          <label for="source" data-en="Source art">ภาพต้นฉบับ</label>
+          <select id="source"></select>
+        </div>
+        <p class="meta" id="size"></p>
+        <button id="copy" class="solid" data-en="Copy original prompt">คัดลอกพรอมป์ต้นฉบับ</button>
+        <a id="download" download class="download"></a>
+        <div id="status" role="status"></div>
+        <details id="prompt">
+          <summary data-en="Prompt & limitations">พรอมป์และข้อจำกัด</summary>
+          <img id="sample" alt="" loading="lazy">
+          <textarea id="verbatim" rows="7" readonly lang="en" aria-label="Exact ImageGen prompt"></textarea>
+          <p id="limit" lang="en"></p>
+        </details>
+      </aside>
+    </div>
+    <section id="library">
+      <div class="row">
+        <h2 data-en="Reusable assets">ชิ้นภาพพร้อมใช้</h2>
+        <div class="row">
+          <label><span data-en="Show">แสดง</span> <select id="kind">
+            <option value="all" data-en="All components">ทุกประเภท</option>
+            <option value="buttons" data-en="Button states">สถานะปุ่ม</option>
+            <option value="panels" data-en="Frames & meters">กรอบและแถบพลัง</option>
+            <option value="items" data-en="Items & icons">ไอเทมและไอคอน</option>
+            <option value="story" data-en="Storyboard">ภาพคัทซีน</option>
+          </select></label>
+          <a href="sprites-manifest.json" download data-en="Crop data ↓">ข้อมูลการตัดภาพ ↓</a>
+        </div>
+      </div>
+      <p class="note" data-en="Select an asset to download. Credit the artist and describe your changes.">เลือกภาพเพื่อดาวน์โหลด ระบุเครดิตและแจ้งการดัดแปลงเมื่อนำไปใช้</p>
+      <div id="assets"></div>
+      <p><a href="ASSETS-LICENSE.md" lang="en">Art · CC BY 4.0</a> · <a href="LICENSE" lang="en">Code · MIT</a> · <a href="cookbook.json" download lang="en">Prompt JSON ↓</a> · <a href="docs/tokens.json" download lang="en">Design tokens ↓</a></p>
+    </section>
+  </div>
+  <section class="type">
+    <div>
+      <h2 data-en="Thai & Latin type test">ทดสอบอักษรไทยและละติน</h2>
+      <p data-en="Use Aa × 2 to inspect the live labels. Check the vowels and tone marks on both lines.">กด Aa × 2 เพื่อดูข้อความจริง ตรวจสระบน ล่าง และวรรณยุกต์เมื่อขึ้นบรรทัดใหม่</p>
+      <a href="docs/implementation.md" data-en="Typography, 9-slice & Roblox">การจัดตัวอักษร กรอบยืด และ Roblox</a>
+    </div>
+    <div class="fixture" lang="th">
+      <h3>ตั้งค่าเสียง</h3><strong>น้ำขึ้นที่ท่าเรือ</strong>
+      <p>จุดพักอยู่ใกล้สะพานด้านตะวันออก</p>
+      <p>๐๑๒๓๔๕๖๗๘๙ · 0123456789</p>
+      <p>ภารกิจ 3/10 · <span lang="en">Save &amp; Exit</span></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap row" lang="en"><span>Open Game UI Lab · Artwork generated with ImageGen</span>
+  <div class="row"><a href="README.md">README</a><a href="QA.md">QA</a><a href="CONTRIBUTING.md">Contribute</a></div>
+</footer>
+</body>
+</html>
